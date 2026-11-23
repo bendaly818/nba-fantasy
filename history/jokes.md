@@ -18,3 +18,12 @@
 - Live section: renderer has none; live week 5 scores were all 0.0 at run time, not published.
 - Halibarn re-roast (requested): bottom four (Brooks 54.0, Powell 44.0, Coward 29.5, Holiday 19.75) = 147.25 < Kyrie 157.0; LeBron 10th on own team; lost Nov 13 by 169.75 and final day; 530.75 behind Dunco in PF.
 - Raunchier pass (requested, all-male group): limp/premature-finish/railed innuendo on Halibarn bottom four, Edgelord/Metti, Neck, Cucky, Vishal. Roster-and-manager-choices only, no real-player sexualising.
+
+## Week 5 (Nov 16 - Nov 22)
+- Clowns/Metti: Embiid and KAT both 206.5; Clowns won all 7 days, 365.25 margin, only 6th-best score (2.25 behind Neck); Metti one 295.0 night (28.9%), other six days 726.5, "hiding in the bathroom"; "Josh's Finest Team" proud for once.
+- Halibarn/****: Halibarn led only 16.75 into Nov 22; **** 44.5 vs 258.75 (214.25 swing), "finishing before the pants come off"; Wemby+Fears 432.25 = 34.8%; Halibarn 8-1 all-play, only loss to Edgelord; "nobody got Blocked By James".
+- Edgelord/Cucky: Edgelord 1,545.25, 5-0, 9-0, no day under 178.75, top two 351.5 = 22.7% (lowest share); Cucky 1,446.75 third-best, 7-2, lost by 98.5; Cucky led after Nov 16, 147.0 v 187.0 Nov 19, 112.25 v 178.75 Nov 21; "holds the coats while the spreadsheet finishes".
+- Neck/Vishal: Neck up 366.5 after Nov 20, won by 214.75; 571.25 in first two days (41.1%), 85.25 Nov 19; Keyonte George best player; Vishal top two 455.0 > 421.75 yet lost; 55.25/76.75 then 295.75 on Nov 22 (25.2%), "showed up after the other team put its clothes back on".
+- Dunco/Shaq: Shaq led by 40.0 after Nov 21, lost last day 121.25 v 310.25; Jokic 312.75 + Murray 233.0 = 545.75; Dunco 20.5 on Nov 19 (week low), 289.75 gap; Trae+Lillard 324.75, "guards who take forever to finish".
+- Awards: Jokic POW (65.25 over Franz 247.5); Blowout Clowns/Metti (150.5 bigger than next); Hard Luck Cucky; Schedule Gods Clowns (4-5); Biggest Day Dunco 310.25 (1.25 over Neck 309.0); Floor Metti (152.75 below Vishal; also 0-9 in week 2).
+- Live section: renderer has none; week 6 scores all 0.0 at run time, not published.
