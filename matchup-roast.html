@@ -97,7 +97,7 @@ const WEEK = {
     { win: { team: 'Fourth time Cucky', pts: 1104.75, stars: [['Deni Avdija', 206], ['Luka Doncic', 186]] },
       lose: { team: 'Wild Metti', pts: 1075.25, stars: [['Cooper Flagg', 156.25], ['Naz Reid', 129.25]] },
       badge: 'Bottom feeders', badgeDark: false,
-      roast: 'Two of the three worst scores in the league met in a room and one of them had to win. Cucky\'s <b>1,104.75</b> was eighth of ten and would have beaten exactly two teams this week, Metti and Vishal, and he drew one of them. He won four of the seven days and was only <b>1.75</b> up going into Nov 29 before a <b>224.5</b> to 196.75 last day put it away by <b>29.5</b>. Avdija (206.0) and Doncic (186.0) did the work. Wild Metti is <b>0-6</b>, 1-8 in all-play, and is still waiting to lose his virginity on the winning side of a game. He led by 66.25 after Nov 24 on a 176.5 day, then lost the lead and the plot, and five of his six scoring days came in under <b>200.0</b>. Flagg (156.25) and Naz Reid (129.25) were his top two and combined for 285.5, and a roster that never got out of second gear.' },
+      roast: 'Two of the three worst scores in the league met in a room and one of them had to win. Cucky\'s <b>1,104.75</b> was eighth of ten, <b>380.50</b> behind Edgelord, and would have beaten exactly two teams all week, Metti and Vishal. This is the display of a man who beat a <b>0-6</b> team by 29.5 and thinks he fucked. He was up only <b>1.75</b> going into Nov 29, which means a winless team had him on the ropes with one day left, and he needed a <b>224.5</b> to 196.75 Sunday to avoid the most humiliating loss of the season. He dropped <b>51.0</b> on Nov 24, a day Metti beat him by 125.5, and <b>79.75</b> on Nov 28, another one Metti took, so the guy with no wins had two days of clear daylight on him. Avdija (206.0) and Doncic (186.0) did all the heavy lifting while the bench lay there: Brandin Podziemski 41.0, Matas Buzelis 39.75, Quentin Grimes 34.5, three men and 115.25 combined, less than Avdija alone by 90.75. The name is Fourth time Cucky and this is what a win looks like when he gets one: a 29.5 handshake from the worst team in the league, a 2-7 all-play, a 3-3 record he did not earn, and a victory lap he should be too embarrassed to take. Wild Metti is 0-6, 1-8 in all-play, still waiting to lose his virginity on the winning side of a game. He led by 66.25 after Nov 24, then lost the lead and the plot, and five of his six scoring days came in under <b>200.0</b>. Flagg (156.25) and Naz Reid (129.25) combined for 285.5.' },
     { win: { team: 'Halibarn', pts: 1357.25, stars: [['Ayo Dosunmu', 214.5], ['Giannis Antetokounmpo', 196.5]] },
       lose: { team: "Vishal's Spirited Team", pts: 979.75, stars: [['Franz Wagner', 162.25], ['Tyler Herro', 159.25]] },
       badge: 'Massacre', badgeDark: true,
@@ -126,7 +126,7 @@ const WEEK = {
     { team: 'Neck like Charlie Kirk', rec: '3-3', pf: 8141.75, ap: '3-6', note: 'Down 354.25 after Nov 28, lost by 237.75. 29.75 ahead of Halibarn' },
     { team: 'Halibarn', rec: '5-1', pf: 8112, ap: '6-3', note: 'Won by 377.5 over Vishal. Dosunmu led it, which the old name would not have predicted' },
     { team: '****', rec: '3-3', pf: 8019.25, ap: '4-5', note: 'Wemby was the best player in the league and they still lost by 24.25. 212.00 clear of Cucky' },
-    { team: 'Fourth time Cucky', rec: '3-3', pf: 7807.25, ap: '2-7', note: 'Eighth-best score and a win. 2-7 in all-play, 3-3 on the board, and still rooting for the schedule' },
+    { team: 'Fourth time Cucky', rec: '3-3', pf: 7807.25, ap: '2-7', note: 'Eighth-best score, 1.75 up with a day left against a 0-6 team. 2-7 in all-play, 3-3 on the board, and the schedule did all of it' },
     { team: "Karl-Anthony's Clowns", rec: '3-3', pf: 7754.25, ap: '5-4', note: 'Led by 147.25, won by 24.25. Gave back 123.00 in two days. 9.25 ahead of Shaqramento' },
     { team: 'Shaqramento Wings', rec: '3-3', pf: 7745, ap: '7-2', note: 'Third-best score, lowest top-two share (25.5%), 1,276.75 clear of Metti in points' },
     { team: 'Wild Metti', rec: '0-6', pf: 6468.25, ap: '1-8', note: 'Still winless at 0-6. Lost to Cucky by 29.5, with five of six scoring days under 200.0' },
@@ -179,7 +179,7 @@ render(WEEK);
 (async () => {
   const a = document.getElementById('pdfdl');
   if (!a) return;
-  const url = '/_blob/d85168a3f6dd39960d3f2244090e4951';
+  const url = '/_blob/c236d49196c1d0655090d98f4d3cd4f4';
   a.href = url; a.target = '_blank'; a.rel = 'noopener';
   let dl = null;
   try { dl = await claude.use('downloads'); } catch (err) {}

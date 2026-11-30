@@ -36,3 +36,4 @@
 - Shaq/Neck: Shaq 15 scorers, top-two 25.5% (lowest); Neck down 354.25 after Nov 28, 308.0 Sunday, "finished when the lights came on"; Brunson 37.0 for Neck (207.75 last week), 91.75 on Clowns; Carter Jr./Peterson on both **** and Neck sheets, "passing the same 40-point benchwarmers".
 - Awards: Wemby POW (22.75 over Castle); Blowout Halibarn/Vishal; Hard Luck Dunco; Schedule Gods Cucky (2-7 AP, won); Biggest Day Edgelord 362.25; Floor Vishal (95.5 under Metti, 0-9).
 - Nov 26 was 0.0 for all ten teams. Live section: renderer has none; week 7 scores all 0.0 at run time, not published.
+- Cucky extra roast (requested): 380.50 behind Edgelord, 'beat a 0-6 team and thinks he fucked', 1.75 up into Sunday, 51.0/79.75 days Metti won, bench Podziemski 41.0 + Buzelis 39.75 + Grimes 34.5 = 115.25 (90.75 under Avdija).
