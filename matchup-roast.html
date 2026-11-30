@@ -1,0 +1,200 @@
+<title>LePhilly Matchup Roast</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #151412; --fg: #F2EDE3; --muted: #A8A092; --rule: #F2EDE3; --red: #E4503A; --red-fg: #151412;
+  --block-bg: #F2EDE3; --block-fg: #151412; --block-accent: #B32A16; --track: #35322C;
+  --display: 'Anton', 'Impact', sans-serif; --label: 'Barlow Condensed', 'Arial Narrow', sans-serif; --body: 'Barlow', system-ui, sans-serif;
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  --bg: #F2EDE3; --fg: #121212; --muted: #555048; --rule: #121212; --red: #D2361F; --red-fg: #FFFFFF;
+  --block-bg: #121212; --block-fg: #F2EDE3; --block-accent: #FFD84A; --track: #D9D2C3; color-scheme: light;
+}
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); }
+* { box-sizing: border-box; }
+.page { max-width: 1080px; margin: 0 auto; padding: 40px 16px 48px; display: flex; flex-direction: column; gap: 40px; }
+.num { font-variant-numeric: tabular-nums; }
+.masthead { display: flex; flex-direction: column; gap: 10px; border-bottom: 6px solid var(--rule); padding-bottom: 26px; }
+.topline { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; font: 700 clamp(15px, 2.6vw, 26px)/1.1 var(--label); letter-spacing: 3px; text-transform: uppercase; }
+.stamp { background: var(--block-bg); color: var(--block-fg); padding: 6px 14px; }
+h1 { margin: 8px 0 0; font: 400 clamp(56px, 14vw, 150px)/0.92 var(--display); letter-spacing: -1px; text-transform: uppercase; text-wrap: balance; }
+.dek { font: 600 clamp(19px, 2.8vw, 30px)/1.25 var(--label); max-width: 900px; }
+h2.sec { margin: 0; font: 700 clamp(15px, 2vw, 20px)/1 var(--label); letter-spacing: 3px; text-transform: uppercase; color: var(--muted); }
+.section { display: flex; flex-direction: column; gap: 18px; }
+.bout { border-top: 4px solid var(--rule); padding-top: 16px; display: flex; flex-direction: column; gap: 14px; }
+.bout-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: baseline; font: 700 clamp(15px, 2vw, 20px)/1 var(--label); letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
+.badge { background: var(--red); color: var(--red-fg); padding: 4px 10px; letter-spacing: 2px; }
+.badge.dark { background: var(--block-bg); color: var(--block-accent); }
+.side { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 16px; row-gap: 6px; align-items: end; }
+.team { font: 800 clamp(26px, 5vw, 44px)/1 var(--label); text-transform: uppercase; overflow-wrap: anywhere; }
+.pts { font: 400 clamp(36px, 7vw, 68px)/1 var(--display); text-align: right; }
+.side.lose .team, .side.lose .pts { color: var(--muted); }
+.tag { font: 700 0.55em/1 var(--label); letter-spacing: 2px; padding: 3px 8px; margin-right: 10px; vertical-align: middle; background: var(--block-bg); color: var(--block-accent); }
+.side.lose .tag { background: transparent; border: 2px solid var(--muted); color: var(--muted); }
+.track { grid-column: 1 / -1; height: 10px; background: var(--track); }
+.track i { display: block; height: 100%; background: var(--fg); }
+.side.lose .track i { background: var(--muted); }
+.stars { font: 600 clamp(15px, 1.9vw, 19px)/1.3 var(--label); letter-spacing: 1px; text-transform: uppercase; color: var(--muted); grid-column: 1 / -1; }
+.stars b { color: var(--fg); font-weight: 700; }
+.roast { font-size: clamp(17px, 2.2vw, 21px); line-height: 1.4; max-width: 70ch; margin: 4px 0 0; }
+.roast b { font-weight: 600; }
+.awards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; }
+.award { padding: 22px 24px; display: flex; flex-direction: column; gap: 6px; border: 4px solid var(--rule); min-width: 0; }
+.award.ink { background: var(--block-bg); color: var(--block-fg); border-color: var(--block-bg); }
+.award.ink .kicker { color: var(--block-accent); }
+.award.red { background: var(--red); color: var(--red-fg); border-color: var(--red); }
+.award.red .kicker { color: inherit; }
+.kicker { font: 700 clamp(15px, 1.9vw, 20px)/1.1 var(--label); letter-spacing: 3px; text-transform: uppercase; color: var(--muted); }
+.award .big { font: 400 clamp(28px, 4.6vw, 44px)/1.05 var(--display); text-transform: uppercase; overflow-wrap: anywhere; }
+.award p { margin: 0; font-size: clamp(16px, 2vw, 21px); line-height: 1.35; }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 560px; }
+th { font: 700 clamp(14px, 1.8vw, 20px)/1 var(--label); letter-spacing: 2px; text-transform: uppercase; color: var(--muted); text-align: right; padding: 0 8px 10px; }
+th:nth-child(1), th:nth-child(2) { text-align: left; }
+td { border-top: 2px solid var(--rule); padding: 12px 8px; text-align: right; font: 700 clamp(20px, 2.6vw, 30px)/1 var(--label); white-space: nowrap; }
+td.rk { text-align: left; font: 400 clamp(26px, 3.4vw, 40px)/1 var(--display); width: 56px; }
+td.nm { text-align: left; font-weight: 800; text-transform: uppercase; white-space: normal; }
+td.nm small { display: block; font: 500 clamp(14px, 1.7vw, 18px)/1.3 var(--body); text-transform: none; color: var(--muted); margin-top: 4px; }
+.up { color: var(--fg); } .dn { color: var(--red); }
+tr:last-child td { border-bottom: 2px solid var(--rule); }
+.live { background: var(--block-bg); color: var(--block-fg); padding: 24px 26px; display: flex; flex-direction: column; gap: 14px; }
+.live .kicker { color: var(--block-accent); }
+.liverow { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 12px; align-items: center; border-top: 1px solid color-mix(in srgb, var(--block-fg) 30%, transparent); padding-top: 12px; font: 700 clamp(17px, 2.4vw, 26px)/1.1 var(--label); text-transform: uppercase; }
+.liverow .l { text-align: left; } .liverow .r { text-align: right; }
+.liverow .mid { font: 400 clamp(18px, 2.6vw, 28px)/1 var(--display); text-align: center; letter-spacing: 0; }
+.liverow .lead { color: var(--block-accent); }
+.liverow small { display: block; font: 500 14px/1.2 var(--body); text-transform: none; opacity: .75; margin-top: 3px; }
+.foot { font-size: 16px; line-height: 1.45; color: var(--muted); border-top: 2px solid var(--rule); padding-top: 14px; }
+@page { size: 1080px 1500px; margin: 0; }
+@media print {
+  html, body { margin: 0; padding: 0; background: var(--bg); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { max-width: none; padding: 48px 56px; }
+  .bout, .award, .liverow, tr { break-inside: avoid; }
+  .noprint { display: none !important; }
+}
+@media (max-width: 520px) {
+  .liverow { grid-template-columns: 1fr; gap: 4px; }
+  .liverow .l, .liverow .r, .liverow .mid { text-align: left; }
+}
+</style>
+
+<main class="page" id="app"></main>
+
+<script>
+const WEEK = {
+  league: 'RWB 26–27 · "LePhilly Dreams"',
+  weekNo: 6,
+  dates: 'Nov 23 – Nov 29',
+  edition: 'Final Scores',
+  dek: 'Matchup 6 is final. Edgelord posted the week\'s best score, <b>1,485.25</b>, and went 9-0 in all-play, while DaddyDunco scored <b>1,439.00</b>, the second-best total in the league, and still lost to him. Vishal\'s Spirited Team limped home with <b>979.75</b> and went 0-9, Wemby dropped 254.75 for a team that lost anyway, and the Clowns pissed away 123.00 of a 147.25 lead and escaped with a pulse.',
+  matchups: [
+    { win: { team: "Karl-Anthony's Clowns", pts: 1203.75, stars: [['Devin Booker', 195.25], ['Cedric Coward', 179.25]] },
+      lose: { team: '****', pts: 1179.5, stars: [['Victor Wembanyama', 254.75], ['Scottie Barnes', 217.5]] },
+      badge: 'Nail-biter', badgeDark: true,
+      roast: 'The Clowns led by <b>147.25</b> after Nov 27, then lost Nov 28 by 48.75 and Nov 29 by 74.25, handing back <b>123.00</b> in two days and crossing the line with a <b>24.25</b> win, the closest game of the week. Josh\'s Finest Team has always known how to start something and has never known how to hold it. Joel Embiid, who put up 206.5 for them last week, delivered <b>48.5</b> this time, 158.0 less and 7.0 below Buddy Hield\'s 55.5. Cedric Coward, who scored 29.5 for Halibarn in week 4, was their second-best player at <b>179.25</b>, which says something about somebody\'s patience. **** had Wemby (254.75) and Barnes (217.5) for 472.25, a full <b>40.0%</b> of the team, and the other nine scorers combined for 707.25. A 320.75 final day, the biggest by either side in this game, wasn\'t enough, because **** spent the first six days polishing the knob and only started pushing on Sunday.' },
+    { win: { team: 'Fourth time Cucky', pts: 1104.75, stars: [['Deni Avdija', 206], ['Luka Doncic', 186]] },
+      lose: { team: 'Wild Metti', pts: 1075.25, stars: [['Cooper Flagg', 156.25], ['Naz Reid', 129.25]] },
+      badge: 'Bottom feeders', badgeDark: false,
+      roast: 'Two of the three worst scores in the league met in a room and one of them had to win. Cucky\'s <b>1,104.75</b> was eighth of ten and would have beaten exactly two teams this week, Metti and Vishal, and he drew one of them. He won four of the seven days and was only <b>1.75</b> up going into Nov 29 before a <b>224.5</b> to 196.75 last day put it away by <b>29.5</b>. Avdija (206.0) and Doncic (186.0) did the work. Wild Metti is <b>0-6</b>, 1-8 in all-play, and is still waiting to lose his virginity on the winning side of a game. He led by 66.25 after Nov 24 on a 176.5 day, then lost the lead and the plot, and five of his six scoring days came in under <b>200.0</b>. Flagg (156.25) and Naz Reid (129.25) were his top two and combined for 285.5, and a roster that never got out of second gear.' },
+    { win: { team: 'Halibarn', pts: 1357.25, stars: [['Ayo Dosunmu', 214.5], ['Giannis Antetokounmpo', 196.5]] },
+      lose: { team: "Vishal's Spirited Team", pts: 979.75, stars: [['Franz Wagner', 162.25], ['Tyler Herro', 159.25]] },
+      badge: 'Massacre', badgeDark: true,
+      roast: 'The biggest margin of the week: <b>377.5</b>, 139.75 more than the next-biggest. Halibarn\'s top three were Ayo Dosunmu (<b>214.5</b>), Giannis (196.5) and LeBron (182.0), meaning a guy the old name never mentioned out-scored both of the guys it did. Halibarn won four days, and three of them (286.0, 273.25, 268.75) were higher than <b>233.5</b>, the best day Vishal had all week. His 979.75 is the lowest score in the league, 95.5 under Metti and below a thousand. He led after Nov 23 by 57.25, then scored <b>84.0</b> on Nov 24 against 286.0 and stayed on his back for the rest of the week with his legs in the air. Only nine of his players put up points at all: Franz (162.25), Herro (159.25) and Michael Porter Jr. (137.75) carried a roster whose flagship Vucevic, pick 86, is nowhere on the scoring sheet. Josh Hart (98.5) and Precious Achiuwa (83.25) are what the rest looks like.' },
+    { win: { team: 'Edgelord', pts: 1485.25, stars: [['Stephon Castle', 232], ['Jaden McDaniels', 201.75]] },
+      lose: { team: 'DaddyDunco', pts: 1439, stars: [['Julius Randle', 189.5], ['Domantas Sabonis', 188.5]] },
+      badge: 'Spreadsheet vs. Everyone', badgeDark: false,
+      roast: 'The spreadsheet is <b>6-0</b> and just beat the second-best score in the league by <b>46.25</b>. Edgelord was never behind after any day, topped by <b>362.25</b> on Nov 25, the biggest day anyone had all week, and a spread-out roster whose top two (Castle and McDaniels, 433.75) are only 29.2% of the team. DaddyDunco posted 1,439.00, a score that beats eight of the other nine teams, and lost because he drew the one that goes 9-0. The loss was a single night, <b>107.25</b> on Nov 28 against Edgelord\'s 208.5, which left him down <b>110.0</b> going into Sunday, and he took back 63.75 of it with 289.0 against 225.25, which is the sound of a man arriving at the party after the cops. Jokic scored 173.0 for him, 139.75 less than last week, so even the Joker had a slow night. Randle (189.5) and Sabonis (188.5) led a roster that bottomed out with Alex Sarr at 17.5.' },
+    { win: { team: 'Shaqramento Wings', pts: 1410.25, stars: [['Immanuel Quickley', 184.75], ['Shai Gilgeous-Alexander', 175.5]] },
+      lose: { team: 'Neck like Charlie Kirk', pts: 1172.5, stars: [['Donovan Clingan', 182.75], ['Jayson Tatum', 173]] },
+      badge: 'Comfortable', badgeDark: false,
+      roast: 'Shaqramento had the third-best score of the week, <b>1,410.25</b>, and 7-2 all-play, from fifteen scoring players where the top two (Quickley and SGA, 360.25) were just <b>25.5%</b> of the total, the lowest share in the league. It is a roster with no stars, just a lot of men doing their jobs. Neck was down <b>354.25</b> after Nov 28 (76.5 that day against 239.5), then dropped <b>308.0</b> on Nov 29 against 191.5, a 116.5-point day that made the margin look respectable and was the equivalent of a guy who finished the moment the lights went on. Clingan (182.75) and Tatum (173.0) led Neck, and Jalen Brunson, who scored 207.75 for him last week, gave him <b>37.0</b>, while Brunson also shows up on the Clowns\' sheet at 91.75, which tells you who got to him first. Wendell Carter Jr. and Darryn Peterson are on both **** and Neck\'s sheets too, so the two of them are apparently passing the same pair of 40-point benchwarmers back and forth. Lost by <b>237.75</b>.' }
+  ],
+  awards: [
+    { cls: 'ink', kicker: 'Player of the Week', big: 'Victor Wembanyama', text: '254.75 points for ****, 22.75 clear of Stephon Castle (232.0), the next-best player in the league. He and Barnes made up 40.0% of the team, and it still lost by 24.25.' },
+    { cls: 'red', kicker: 'Blowout', big: 'Halibarn over Vishal', text: '377.5 points, 139.75 bigger than Shaqramento over Neck (237.75), the second-largest. The Nail-biter was the Clowns over **** by 24.25.' },
+    { cls: '', kicker: 'Hard Luck', big: 'DaddyDunco', text: '1,439.00, second-best score of the week, 8-1 in all-play, and he lost by 46.25 to the one team that went 9-0. He is 3-3 on the year with the most points for in the league.' },
+    { cls: '', kicker: 'Schedule Gods', big: 'Fourth time Cucky', text: 'All-play 2-7, eighth-best score of the week (1,104.75), and he still won because he drew Wild Metti, 1-8, by 29.5. That score would have lost to eight other teams.' },
+    { cls: '', kicker: 'Biggest Day', big: 'Edgelord', text: '362.25 on Nov 25, 37.5 over DaddyDunco\'s 324.75 the same day. Nov 26 was 0.0 for all ten teams, so nobody gets blamed for that one.' },
+    { cls: '', kicker: 'Floor of the Week', big: "Vishal's Spirited Team", text: '979.75, all-play 0-9, 95.5 below the next-worst team (Wild Metti, 1,075.25), and he lost to Halibarn by 377.5. He is 1-5 with the league\'s worst points for.' }
+  ],
+  standingsNote: 'Ranked by season points for as ESPN reports them, through the end of matchup 6. Record is ESPN\'s overall record. All-play is this week\'s final scores only: each team against the other nine.',
+  standings: [
+    { team: 'DaddyDunco', rec: '3-3', pf: 8665.75, ap: '8-1', note: 'First in points, 8-1 in all-play, and 3-3 because he met the spreadsheet. 55.50 clear of Edgelord' },
+    { team: 'Edgelord', rec: '6-0', pf: 8610.25, ap: '9-0', note: 'The only unbeaten team. Best score of the week, biggest day (362.25), never behind. 468.50 clear of Neck' },
+    { team: 'Neck like Charlie Kirk', rec: '3-3', pf: 8141.75, ap: '3-6', note: 'Down 354.25 after Nov 28, lost by 237.75. 29.75 ahead of Halibarn' },
+    { team: 'Halibarn', rec: '5-1', pf: 8112, ap: '6-3', note: 'Won by 377.5 over Vishal. Dosunmu led it, which the old name would not have predicted' },
+    { team: '****', rec: '3-3', pf: 8019.25, ap: '4-5', note: 'Wemby was the best player in the league and they still lost by 24.25. 212.00 clear of Cucky' },
+    { team: 'Fourth time Cucky', rec: '3-3', pf: 7807.25, ap: '2-7', note: 'Eighth-best score and a win. 2-7 in all-play, 3-3 on the board, and still rooting for the schedule' },
+    { team: "Karl-Anthony's Clowns", rec: '3-3', pf: 7754.25, ap: '5-4', note: 'Led by 147.25, won by 24.25. Gave back 123.00 in two days. 9.25 ahead of Shaqramento' },
+    { team: 'Shaqramento Wings', rec: '3-3', pf: 7745, ap: '7-2', note: 'Third-best score, lowest top-two share (25.5%), 1,276.75 clear of Metti in points' },
+    { team: 'Wild Metti', rec: '0-6', pf: 6468.25, ap: '1-8', note: 'Still winless at 0-6. Lost to Cucky by 29.5, with five of six scoring days under 200.0' },
+    { team: "Vishal's Spirited Team", rec: '1-5', pf: 6311.75, ap: '0-9', note: 'Last in points, 156.50 behind Metti. Best day 233.5, below three of Halibarn\'s days' }
+  ],
+  footnote: 'Scores are ESPN\'s final totals for matchup period 6 (scoring days Nov 23 to Nov 29); all five games show a decided winner. Player totals are full-week fantasy points from the box score. Nov 26 scored 0.0 for every team. <span class="noprint"><a href="#" id="pdfdl" style="color:var(--fg)">Download the Week 6 PDF</a>.</span>'
+};
+
+/* ============ renderer ============ */
+const f = n => n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+function bout(m, i) {
+  const max = Math.max(m.win.pts, m.lose.pts);
+  const margin = m.win.pts - m.lose.pts;
+  const stars = s => s.stars.map(x => `<b>${x[0]}</b> ${f(x[1])}`).join(' &nbsp;·&nbsp; ');
+  const side = (s, cls, tag) => `
+    <div class="side ${cls}">
+      <div class="team"><span class="tag">${tag}</span>${s.team}</div>
+      <div class="pts num">${f(s.pts)}</div>
+      <div class="track"><i style="width:${(s.pts / max * 100).toFixed(1)}%"></i></div>
+      <div class="stars">${stars(s)}</div>
+    </div>`;
+  return `
+  <article class="bout">
+    <div class="bout-head"><span>Matchup ${i + 1} · Won by <span class="num">${f(margin)}</span></span><span class="badge ${m.badgeDark ? 'dark' : ''}">${m.badge}</span></div>
+    ${side(m.win, 'win', 'W')}
+    ${side(m.lose, 'lose', 'L')}
+    <p class="roast">${m.roast}</p>
+  </article>`;
+}
+function render(w) {
+  const rows = w.standings.map((s, i) => `
+    <tr><td class="rk">${i + 1}</td>
+    <td class="nm">${s.team}<small>${s.note}</small></td>
+    <td class="num">${s.rec}</td><td class="num">${f(s.pf)}</td><td class="num">${s.ap}</td></tr>`).join('');
+  document.getElementById('app').innerHTML = `
+  <header class="masthead">
+    <div class="topline"><span>${w.league}</span><span class="stamp">Week ${w.weekNo} · ${w.dates}</span></div>
+    <h1>Matchup<br>Roast</h1>
+    <div class="dek">${w.dek}</div>
+  </header>
+  <section class="section"><h2 class="sec">The Scoreboard · ${w.edition}</h2>${w.matchups.map(bout).join('')}</section>
+  <section class="section"><h2 class="sec">The Hardware</h2>
+    <div class="awards">${w.awards.map(a => `<div class="award ${a.cls}"><span class="kicker">${a.kicker}</span><span class="big">${a.big}</span><p>${a.text}</p></div>`).join('')}</div></section>
+  <section class="section"><h2 class="sec">Power Rankings</h2>
+    <div class="tablewrap"><table><thead><tr><th>#</th><th>Team</th><th>Record</th><th>Points</th><th>All-play</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="foot" style="border:0;padding:0">${w.standingsNote}</p></section>
+  <div class="foot">${w.footnote}</div>`;
+}
+render(WEEK);
+(async () => {
+  const a = document.getElementById('pdfdl');
+  if (!a) return;
+  const url = '/_blob/d85168a3f6dd39960d3f2244090e4951';
+  a.href = url; a.target = '_blank'; a.rel = 'noopener';
+  let dl = null;
+  try { dl = await claude.use('downloads'); } catch (err) {}
+  if (!dl) return;
+  a.addEventListener('click', async e => {
+    e.preventDefault();
+    try {
+      const r = await fetch(url);
+      if (!r.ok) throw new Error('fetch ' + r.status);
+      const blob = await r.blob();
+      await dl.save({ filename: 'matchup-roast-week6.pdf', data: blob });
+    } catch (err) {
+      if (err && err.code === 'declined') return;
+      window.open(url, '_blank');
+    }
+  });
+})();
+</script>
