@@ -27,3 +27,12 @@
 - Dunco/Shaq: Shaq led by 40.0 after Nov 21, lost last day 121.25 v 310.25; Jokic 312.75 + Murray 233.0 = 545.75; Dunco 20.5 on Nov 19 (week low), 289.75 gap; Trae+Lillard 324.75, "guards who take forever to finish".
 - Awards: Jokic POW (65.25 over Franz 247.5); Blowout Clowns/Metti (150.5 bigger than next); Hard Luck Cucky; Schedule Gods Clowns (4-5); Biggest Day Dunco 310.25 (1.25 over Neck 309.0); Floor Metti (152.75 below Vishal; also 0-9 in week 2).
 - Live section: renderer has none; week 6 scores all 0.0 at run time, not published.
+
+## Week 6 (Nov 23 - Nov 29)
+- Clowns/****: Clowns led 147.25 after Nov 27, lost last two days by 48.75 and 74.25 (123.00 back), won by 24.25 (nail-biter); Embiid 48.5 vs 206.5 last week, 7.0 under Hield; Coward 179.25 (29.5 for Halibarn in week 4); **** Wemby+Barnes 472.25 = 40.0%, 320.75 last day, "polishing the knob until Sunday".
+- Cucky/Metti: Cucky 1,104.75 eighth, beats only Metti/Vishal; led by 1.75 into Nov 29, won last day 224.5 v 196.75; Metti 0-6, "virginity on the winning side", led 66.25 after Nov 24, five of six days under 200.
+- Halibarn/Vishal: 377.5 margin (139.75 over next); Dosunmu 214.5 > Giannis, LeBron; three Halibarn days beat Vishal's best day 233.5; Vishal 979.75, 0-9, 84.0 on Nov 24 "on his back, legs in the air"; only nine scorers, Vucevic pick 86 absent; Hart 98.5, Achiuwa 83.25.
+- Edgelord/Dunco: 46.25 margin, Edgelord never behind, 362.25 biggest day; Dunco 1,439.00 second-best, 107.25 on Nov 28, down 110.0 into Sunday, "arrived after the cops"; Jokic 173.0 (139.75 under last week); Sarr 17.5.
+- Shaq/Neck: Shaq 15 scorers, top-two 25.5% (lowest); Neck down 354.25 after Nov 28, 308.0 Sunday, "finished when the lights came on"; Brunson 37.0 for Neck (207.75 last week), 91.75 on Clowns; Carter Jr./Peterson on both **** and Neck sheets, "passing the same 40-point benchwarmers".
+- Awards: Wemby POW (22.75 over Castle); Blowout Halibarn/Vishal; Hard Luck Dunco; Schedule Gods Cucky (2-7 AP, won); Biggest Day Edgelord 362.25; Floor Vishal (95.5 under Metti, 0-9).
+- Nov 26 was 0.0 for all ten teams. Live section: renderer has none; week 7 scores all 0.0 at run time, not published.
