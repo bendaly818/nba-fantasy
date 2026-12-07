@@ -119,18 +119,18 @@ const WEEK = {
     { cls: '', kicker: 'Biggest Day', big: 'Fourth time Cucky', text: '297.5 on Dec 2, 6.75 over DaddyDunco\'s 290.75 on Nov 30, the second-biggest day. Cucky also lost Dec 5 to the Clowns with 51.75, so it\'s not all glory.' },
     { cls: '', kicker: 'Floor of the Week', big: 'Wild Metti', text: '826.5, all-play 0-9, 12.5 below the next-worst team (Vishal, 839.0). Dec 3 was a flat 0.0 for the whole roster. Shaqramento\'s 0.0 on Dec 4 was the lowest day too, but at least they scored the rest of the week.' }
   ],
-  standingsNote: 'Ranked by season points for as ESPN reports them, through the end of matchup 7. Record is ESPN\'s overall record. All-play is this week\'s final scores only: each team against the other nine.',
+  standingsNote: 'Ranked by ESPN overall record, then season points for as the tiebreaker, through the end of matchup 7. All-play is this week\'s final scores only: each team against the other nine.',
   standings: [
-    { team: 'Edgelord', rec: '7-0', pf: 9908.5, ap: '7-2', note: 'The only unbeaten team, and first in points again. Never trailed after a day. 117.50 clear of DaddyDunco' },
-    { team: 'DaddyDunco', rec: '4-3', pf: 9791, ap: '5-4', note: 'Jokic was the best player in the league and the team still scored only 1,125.25. 313.50 clear of Halibarn' },
-    { team: 'Halibarn', rec: '6-1', pf: 9477.5, ap: '8-1', note: 'Second-best score, Haliburton on the sheet at 33.0 and Giannis, LeBron and AD all playing. 90.25 clear of Neck' },
-    { team: 'Neck like Charlie Kirk', rec: '3-4', pf: 9387.25, ap: '6-3', note: 'Fourth-best score and lost by 50.75. 106.75 ahead of Cucky' },
-    { team: 'Fourth time Cucky', rec: '4-3', pf: 9280.5, ap: '9-0', note: 'Best score of the week, 9-0 in all-play, 514.0 over the Clowns, still only fifth in points. 303.25 clear of ****' },
-    { team: '****', rec: '4-3', pf: 8977.25, ap: '2-7', note: 'Won with the eighth-best score. Wemby had 150.75, 104.0 down. 260.00 clear of Shaqramento' },
-    { team: 'Shaqramento Wings', rec: '3-4', pf: 8717.25, ap: '4-5', note: 'Posted a 0.0 on Dec 4, the lowest day of the week. 3.75 ahead of the Clowns' },
-    { team: "Karl-Anthony's Clowns", rec: '3-4', pf: 8713.5, ap: '3-6', note: 'One day won all week and a 32.0 on Dec 3. Lost by 514.0. 1,418.75 clear of Metti' },
-    { team: 'Wild Metti', rec: '0-7', pf: 7294.75, ap: '0-9', note: 'Last in score and 0-9 in all-play, with a 0.0 on Dec 3. 144.00 clear of Vishal in points' },
-    { team: "Vishal's Spirited Team", rec: '1-6', pf: 7150.75, ap: '1-8', note: 'Last in points. 26.25 combined on Dec 4 and Dec 5 against 160.5 for ****' }
+    { team: 'Edgelord', rec: '7-0', pf: 9908.5, ap: '7-2', note: 'The only unbeaten team, and first in points too. Never trailed after a day this week' },
+    { team: 'Halibarn', rec: '6-1', pf: 9477.5, ap: '8-1', note: 'Second-best score, Haliburton on the sheet at 33.0 and Giannis, LeBron and AD all playing' },
+    { team: 'DaddyDunco', rec: '4-3', pf: 9791, ap: '5-4', note: 'Best record of the 4-3 pack and second in points. Jokic was the best player in the league and the team still scored only 1,125.25' },
+    { team: 'Fourth time Cucky', rec: '4-3', pf: 9280.5, ap: '9-0', note: 'Best score of the week, 9-0 in all-play, 514.0 over the Clowns, and still only fifth in points' },
+    { team: '****', rec: '4-3', pf: 8977.25, ap: '2-7', note: 'Won with the eighth-best score. Wemby had 150.75, 104.0 down on last week' },
+    { team: 'Neck like Charlie Kirk', rec: '3-4', pf: 9387.25, ap: '6-3', note: 'Fourth-best score and lost by 50.75. Fourth in points, sixth on the ladder' },
+    { team: 'Shaqramento Wings', rec: '3-4', pf: 8717.25, ap: '4-5', note: 'Posted a 0.0 on Dec 4, the lowest day of the week. 3.75 points ahead of the Clowns' },
+    { team: "Karl-Anthony's Clowns", rec: '3-4', pf: 8713.5, ap: '3-6', note: 'One day won all week and a 32.0 on Dec 3. Lost by 514.0' },
+    { team: "Vishal's Spirited Team", rec: '1-6', pf: 7150.75, ap: '1-8', note: 'Last in points. 26.25 combined on Dec 4 and Dec 5 against 160.5 for ****. Still has a win Metti can only dream of' },
+    { team: 'Wild Metti', rec: '0-7', pf: 7294.75, ap: '0-9', note: 'The only winless team, last in score this week and 0-9 in all-play, with a 0.0 on Dec 3. 144.00 points ahead of Vishal' }
   ],
   footnote: 'Scores are ESPN\'s final totals for matchup period 7 (scoring days Nov 30 to Dec 6); all five games show a decided winner. Player totals are full-week fantasy points from the box score. <span class="noprint"><a href="#" id="pdfdl" style="color:var(--fg)">Download the Week 7 PDF</a>.</span>'
 };
@@ -179,7 +179,7 @@ render(WEEK);
 (async () => {
   const a = document.getElementById('pdfdl');
   if (!a) return;
-  const url = '/_blob/7a121d4904e3d4866c33840e27aeebbb';
+  const url = '/_blob/d816d11facf3055f1f12b38ac1eaa42d';
   a.href = url; a.target = '_blank'; a.rel = 'noopener';
   let dl = null;
   try { dl = await claude.use('downloads'); } catch (err) {}
