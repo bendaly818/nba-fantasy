@@ -1,0 +1,895 @@
+{
+ "matchupPeriod": 7,
+ "currentMatchupPeriod": 8,
+ "scoringDays": [
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48
+ ],
+ "matchups": [
+  {
+   "win": {
+    "team": "Fourth time Cucky",
+    "pts": 1473.25,
+    "byDay": {
+     "48": 210.25,
+     "42": 235.5,
+     "43": 272.5,
+     "44": 297.5,
+     "45": 234.0,
+     "46": 171.75,
+     "47": 51.75
+    },
+    "top": [
+     [
+      "Luka Doncic",
+      221.0
+     ],
+     [
+      "Deni Avdija",
+      180.75
+     ]
+    ],
+    "all": [
+     [
+      "Luka Doncic",
+      221.0
+     ],
+     [
+      "Deni Avdija",
+      180.75
+     ],
+     [
+      "De'Aaron Fox",
+      159.75
+     ],
+     [
+      "Darryn Peterson",
+      153.75
+     ],
+     [
+      "Jarrett Allen",
+      150.5
+     ],
+     [
+      "Zion Williamson",
+      134.25
+     ],
+     [
+      "Dyson Daniels",
+      129.25
+     ],
+     [
+      "Kyshawn George",
+      127.75
+     ],
+     [
+      "P.J. Washington",
+      108.0
+     ],
+     [
+      "Brandin Podziemski",
+      46.0
+     ],
+     [
+      "Yaxel Lendeborg",
+      43.5
+     ],
+     [
+      "Jordan Poole",
+      18.75
+     ]
+    ]
+   },
+   "lose": {
+    "team": "Karl-Anthony's Clowns",
+    "pts": 959.25,
+    "byDay": {
+     "48": 185.5,
+     "42": 62.75,
+     "43": 272.0,
+     "44": 214.5,
+     "45": 32.0,
+     "46": 125.25,
+     "47": 67.25
+    },
+    "top": [
+     [
+      "Jalen Brunson",
+      149.75
+     ],
+     [
+      "Devin Booker",
+      138.0
+     ]
+    ],
+    "all": [
+     [
+      "Jalen Brunson",
+      149.75
+     ],
+     [
+      "Devin Booker",
+      138.0
+     ],
+     [
+      "Joel Embiid",
+      124.5
+     ],
+     [
+      "Karl-Anthony Towns",
+      103.75
+     ],
+     [
+      "Dylan Harper",
+      101.0
+     ],
+     [
+      "Cedric Coward",
+      99.25
+     ],
+     [
+      "Moussa Diabate",
+      81.25
+     ],
+     [
+      "Brice Sensabaugh",
+      32.0
+     ],
+     [
+      "Ty Jerome",
+      31.25
+     ],
+     [
+      "Collin Murray-Boyles",
+      28.75
+     ],
+     [
+      "Darius Garland",
+      27.5
+     ],
+     [
+      "Saddiq Bey",
+      23.25
+     ],
+     [
+      "Paul Reed",
+      12.0
+     ],
+     [
+      "Luguentz Dort",
+      7.0
+     ]
+    ]
+   },
+   "margin": 514.0
+  },
+  {
+   "win": {
+    "team": "****",
+    "pts": 958.0,
+    "byDay": {
+     "48": 142.5,
+     "42": 159.25,
+     "43": 219.75,
+     "44": 207.0,
+     "45": 69.0,
+     "46": 94.5,
+     "47": 66.0
+    },
+    "top": [
+     [
+      "Victor Wembanyama",
+      150.75
+     ],
+     [
+      "Amen Thompson",
+      116.0
+     ]
+    ],
+    "all": [
+     [
+      "Victor Wembanyama",
+      150.75
+     ],
+     [
+      "Amen Thompson",
+      116.0
+     ],
+     [
+      "Miles Bridges",
+      109.25
+     ],
+     [
+      "Jeremiah Fears",
+      105.25
+     ],
+     [
+      "Onyeka Okongwu",
+      101.75
+     ],
+     [
+      "Kel'el Ware",
+      101.75
+     ],
+     [
+      "Ja Morant",
+      94.0
+     ],
+     [
+      "Scottie Barnes",
+      72.0
+     ],
+     [
+      "Toumani Camara",
+      68.75
+     ],
+     [
+      "Anthony Black",
+      38.5
+     ]
+    ]
+   },
+   "lose": {
+    "team": "Vishal's Spirited Team",
+    "pts": 839.0,
+    "byDay": {
+     "48": 240.0,
+     "42": 113.5,
+     "43": 140.0,
+     "44": 241.75,
+     "45": 77.5,
+     "46": 26.25,
+     "47": 0.0
+    },
+    "top": [
+     [
+      "Franz Wagner",
+      137.0
+     ],
+     [
+      "Brandon Ingram",
+      113.75
+     ]
+    ],
+    "all": [
+     [
+      "Franz Wagner",
+      137.0
+     ],
+     [
+      "Brandon Ingram",
+      113.75
+     ],
+     [
+      "Isaiah Joe",
+      101.75
+     ],
+     [
+      "Jalen Smith",
+      87.75
+     ],
+     [
+      "Josh Hart",
+      83.75
+     ],
+     [
+      "Tyler Herro",
+      81.25
+     ],
+     [
+      "Precious Achiuwa",
+      76.0
+     ],
+     [
+      "Josh Giddey",
+      73.75
+     ],
+     [
+      "Michael Porter Jr.",
+      57.75
+     ],
+     [
+      "Dominick Barlow",
+      26.25
+     ]
+    ]
+   },
+   "margin": 119.0
+  },
+  {
+   "win": {
+    "team": "DaddyDunco",
+    "pts": 1125.25,
+    "byDay": {
+     "48": 231.75,
+     "42": 290.75,
+     "43": 147.75,
+     "44": 286.75,
+     "45": 101.0,
+     "46": 23.5,
+     "47": 43.75
+    },
+    "top": [
+     [
+      "Nikola Jokic",
+      236.0
+     ],
+     [
+      "Donovan Mitchell",
+      155.25
+     ]
+    ],
+    "all": [
+     [
+      "Nikola Jokic",
+      236.0
+     ],
+     [
+      "Donovan Mitchell",
+      155.25
+     ],
+     [
+      "Walker Kessler",
+      127.75
+     ],
+     [
+      "Domantas Sabonis",
+      107.75
+     ],
+     [
+      "Jonathan Kuminga",
+      79.75
+     ],
+     [
+      "Brandon Miller",
+      69.75
+     ],
+     [
+      "Jamal Murray",
+      62.5
+     ],
+     [
+      "Darius Acuff Jr.",
+      61.0
+     ],
+     [
+      "Jusuf Nurkic",
+      45.5
+     ],
+     [
+      "Payton Pritchard",
+      43.75
+     ],
+     [
+      "Ajay Mitchell",
+      43.75
+     ],
+     [
+      "Matas Buzelis",
+      37.0
+     ],
+     [
+      "Jrue Holiday",
+      32.0
+     ],
+     [
+      "Devin Vassell",
+      23.5
+     ]
+    ]
+   },
+   "lose": {
+    "team": "Wild Metti",
+    "pts": 826.5,
+    "byDay": {
+     "48": 130.0,
+     "42": 138.75,
+     "43": 182.75,
+     "44": 239.25,
+     "45": 0.0,
+     "46": 113.5,
+     "47": 22.25
+    },
+    "top": [
+     [
+      "Cooper Flagg",
+      200.0
+     ],
+     [
+      "Austin Reaves",
+      131.25
+     ]
+    ],
+    "all": [
+     [
+      "Cooper Flagg",
+      200.0
+     ],
+     [
+      "Austin Reaves",
+      131.25
+     ],
+     [
+      "Pascal Siakam",
+      119.0
+     ],
+     [
+      "Nickeil Alexander-Walker",
+      102.5
+     ],
+     [
+      "Mikal Bridges",
+      91.5
+     ],
+     [
+      "Isaiah Hartenstein",
+      90.75
+     ],
+     [
+      "Neemias Queta",
+      42.5
+     ],
+     [
+      "Jalen Green",
+      31.5
+     ],
+     [
+      "Naz Reid",
+      17.5
+     ]
+    ]
+   },
+   "margin": 298.75
+  },
+  {
+   "win": {
+    "team": "Halibarn",
+    "pts": 1365.5,
+    "byDay": {
+     "48": 193.5,
+     "42": 255.5,
+     "43": 200.5,
+     "44": 254.75,
+     "45": 226.0,
+     "46": 97.0,
+     "47": 138.25
+    },
+    "top": [
+     [
+      "Anthony Davis",
+      221.25
+     ],
+     [
+      "Ausar Thompson",
+      160.75
+     ]
+    ],
+    "all": [
+     [
+      "Anthony Davis",
+      221.25
+     ],
+     [
+      "Ausar Thompson",
+      160.75
+     ],
+     [
+      "AJ Dybantsa",
+      140.75
+     ],
+     [
+      "Giannis Antetokounmpo",
+      122.0
+     ],
+     [
+      "Kyrie Irving",
+      119.5
+     ],
+     [
+      "LeBron James",
+      107.5
+     ],
+     [
+      "OG Anunoby",
+      105.5
+     ],
+     [
+      "Coby White",
+      90.75
+     ],
+     [
+      "Derrick White",
+      89.5
+     ],
+     [
+      "Peyton Watson",
+      79.75
+     ],
+     [
+      "Ayo Dosunmu",
+      62.0
+     ],
+     [
+      "Wendell Carter Jr.",
+      33.25
+     ],
+     [
+      "Tyrese Haliburton",
+      33.0
+     ]
+    ]
+   },
+   "lose": {
+    "team": "Shaqramento Wings",
+    "pts": 972.25,
+    "byDay": {
+     "48": 221.75,
+     "42": 201.5,
+     "43": 230.0,
+     "44": 196.25,
+     "45": 78.75,
+     "46": 0.0,
+     "47": 44.0
+    },
+    "top": [
+     [
+      "Shai Gilgeous-Alexander",
+      200.0
+     ],
+     [
+      "Trae Young",
+      156.5
+     ]
+    ],
+    "all": [
+     [
+      "Shai Gilgeous-Alexander",
+      200.0
+     ],
+     [
+      "Trae Young",
+      156.5
+     ],
+     [
+      "Kevin Durant",
+      117.25
+     ],
+     [
+      "Paul George",
+      84.25
+     ],
+     [
+      "Fred VanVleet",
+      78.5
+     ],
+     [
+      "Rudy Gobert",
+      77.75
+     ],
+     [
+      "Klay Thompson",
+      76.25
+     ],
+     [
+      "Ivica Zubac",
+      52.75
+     ],
+     [
+      "Andrew Nembhard",
+      49.25
+     ],
+     [
+      "Immanuel Quickley",
+      42.25
+     ],
+     [
+      "Derik Queen",
+      23.25
+     ],
+     [
+      "Buddy Hield",
+      14.25
+     ]
+    ]
+   },
+   "margin": 393.25
+  },
+  {
+   "win": {
+    "team": "Edgelord",
+    "pts": 1296.25,
+    "byDay": {
+     "48": 193.0,
+     "42": 186.25,
+     "43": 274.75,
+     "44": 256.0,
+     "45": 140.75,
+     "46": 130.5,
+     "47": 115.0
+    },
+    "top": [
+     [
+      "Alperen Sengun",
+      205.0
+     ],
+     [
+      "Tyrese Maxey",
+      174.75
+     ]
+    ],
+    "all": [
+     [
+      "Alperen Sengun",
+      205.0
+     ],
+     [
+      "Tyrese Maxey",
+      174.75
+     ],
+     [
+      "VJ Edgecombe",
+      138.0
+     ],
+     [
+      "Stephon Castle",
+      114.5
+     ],
+     [
+      "Bam Adebayo",
+      109.25
+     ],
+     [
+      "Jaden McDaniels",
+      88.25
+     ],
+     [
+      "Desmond Bane",
+      81.25
+     ],
+     [
+      "Day'Ron Sharpe",
+      78.5
+     ],
+     [
+      "Scoot Henderson",
+      67.25
+     ],
+     [
+      "Cam Spencer",
+      53.0
+     ],
+     [
+      "Bones Hyland",
+      39.0
+     ],
+     [
+      "Rui Hachimura",
+      37.5
+     ],
+     [
+      "Isaiah Joe",
+      35.5
+     ],
+     [
+      "Derrick Jones Jr.",
+      30.0
+     ],
+     [
+      "Tre Jones",
+      27.75
+     ],
+     [
+      "Daniss Jenkins",
+      16.75
+     ]
+    ]
+   },
+   "lose": {
+    "team": "Neck like Charlie Kirk",
+    "pts": 1245.5,
+    "byDay": {
+     "48": 218.0,
+     "42": 165.5,
+     "43": 213.75,
+     "44": 158.75,
+     "45": 260.75,
+     "46": 81.25,
+     "47": 147.5
+    },
+    "top": [
+     [
+      "Jayson Tatum",
+      179.5
+     ],
+     [
+      "Jalen Johnson",
+      157.25
+     ]
+    ],
+    "all": [
+     [
+      "Jayson Tatum",
+      179.5
+     ],
+     [
+      "Jalen Johnson",
+      157.25
+     ],
+     [
+      "Donovan Clingan",
+      151.5
+     ],
+     [
+      "Keyonte George",
+      127.5
+     ],
+     [
+      "Davion Mitchell",
+      109.5
+     ],
+     [
+      "Ace Bailey",
+      97.0
+     ],
+     [
+      "Jabari Smith Jr.",
+      96.5
+     ],
+     [
+      "James Harden",
+      81.25
+     ],
+     [
+      "Payton Pritchard",
+      66.75
+     ],
+     [
+      "Daniss Jenkins",
+      48.25
+     ],
+     [
+      "Wendell Carter Jr.",
+      39.25
+     ],
+     [
+      "De'Andre Hunter",
+      38.25
+     ],
+     [
+      "Julian Champagnie",
+      28.75
+     ],
+     [
+      "Alex Sarr",
+      24.25
+     ]
+    ]
+   },
+   "margin": 50.75
+  }
+ ],
+ "scores": {
+  "Fourth time Cucky": 1473.25,
+  "Karl-Anthony's Clowns": 959.25,
+  "****": 958.0,
+  "Vishal's Spirited Team": 839.0,
+  "DaddyDunco": 1125.25,
+  "Wild Metti": 826.5,
+  "Halibarn": 1365.5,
+  "Shaqramento Wings": 972.25,
+  "Edgelord": 1296.25,
+  "Neck like Charlie Kirk": 1245.5
+ },
+ "allPlay": {
+  "Fourth time Cucky": "9-0",
+  "Karl-Anthony's Clowns": "3-6",
+  "****": "2-7",
+  "Vishal's Spirited Team": "1-8",
+  "DaddyDunco": "5-4",
+  "Wild Metti": "0-9",
+  "Halibarn": "8-1",
+  "Shaqramento Wings": "4-5",
+  "Edgelord": "7-2",
+  "Neck like Charlie Kirk": "6-3"
+ },
+ "lowestDay": [
+  0.0,
+  "Shaqramento Wings",
+  "46"
+ ],
+ "biggestDay": [
+  297.5,
+  "Fourth time Cucky",
+  "44"
+ ],
+ "standings": [
+  {
+   "team": "Edgelord",
+   "rec": "7-0",
+   "pf": 9908.5
+  },
+  {
+   "team": "DaddyDunco",
+   "rec": "4-3",
+   "pf": 9791.0
+  },
+  {
+   "team": "Halibarn",
+   "rec": "6-1",
+   "pf": 9477.5
+  },
+  {
+   "team": "Neck like Charlie Kirk",
+   "rec": "3-4",
+   "pf": 9387.25
+  },
+  {
+   "team": "Fourth time Cucky",
+   "rec": "4-3",
+   "pf": 9280.5
+  },
+  {
+   "team": "****",
+   "rec": "4-3",
+   "pf": 8977.25
+  },
+  {
+   "team": "Shaqramento Wings",
+   "rec": "3-4",
+   "pf": 8717.25
+  },
+  {
+   "team": "Karl-Anthony's Clowns",
+   "rec": "3-4",
+   "pf": 8713.5
+  },
+  {
+   "team": "Wild Metti",
+   "rec": "0-7",
+   "pf": 7294.75
+  },
+  {
+   "team": "Vishal's Spirited Team",
+   "rec": "1-6",
+   "pf": 7150.75
+  }
+ ],
+ "live": [
+  [
+   "Karl-Anthony's Clowns",
+   0.0,
+   0.0,
+   "Vishal's Spirited Team"
+  ],
+  [
+   "DaddyDunco",
+   0.0,
+   0.0,
+   "Fourth time Cucky"
+  ],
+  [
+   "Shaqramento Wings",
+   0.0,
+   0.0,
+   "****"
+  ],
+  [
+   "Neck like Charlie Kirk",
+   0.0,
+   0.0,
+   "Wild Metti"
+  ],
+  [
+   "Edgelord",
+   0.0,
+   0.0,
+   "Halibarn"
+  ]
+ ],
+ "liveScoringPeriod": 49
+}
