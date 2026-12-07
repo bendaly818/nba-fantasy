@@ -37,3 +37,12 @@
 - Awards: Wemby POW (22.75 over Castle); Blowout Halibarn/Vishal; Hard Luck Dunco; Schedule Gods Cucky (2-7 AP, won); Biggest Day Edgelord 362.25; Floor Vishal (95.5 under Metti, 0-9).
 - Nov 26 was 0.0 for all ten teams. Live section: renderer has none; week 7 scores all 0.0 at run time, not published.
 - Cucky extra roast (requested): 380.50 behind Edgelord, 'beat a 0-6 team and thinks he fucked', 1.75 up into Sunday, 51.0/79.75 days Metti won, bench Podziemski 41.0 + Buzelis 39.75 + Grimes 34.5 = 115.25 (90.75 under Avdija).
+
+## Week 7 (Nov 30 - Dec 6)
+- Cucky/Clowns: Cucky 1,473.25 best score, 9-0 AP, 514.0 margin (biggest); nine players over 100, top two 27.3%; Clowns won one day (Dec 5, 15.5, Cucky 51.75), Dec 3 32.0 v 234.0 (202.0); seven bench scorers 161.75 (59.25 under Luka); Dort 7.0, Reed 12.0; KAT 103.75 fourth on his own team; "name is a diagnosis".
+- ****/Vishal: **** 958.0 eighth, 2-7 AP, won by 119.0; Wemby 150.75 (104.0 down); Vishal 26.25 across Dec 4-5 (0.0 on Dec 5) vs 160.5, then 240.0 Dec 6 "discovering the app"; Vucevic absent again.
+- Dunco/Metti: Metti 0-7, 0-9 AP, 826.5 lowest, 0.0 on Dec 3, Flagg+Reaves 40.1%; Dunco 725.25 first three days then 168.25 (Dec 3-5); Jokic 236.0 = 21.0%; "limp handshake", "dresses in the dark".
+- Halibarn/Shaq: Halibarn 1,365.5, 8-1 AP, 393.25; Giannis+LeBron+Haliburton 262.5 < AD+Ausar; Haliburton 33.0 team-lowest (0.25 under Carter Jr.); Shaq 0.0 on Dec 4 (week-low day), 122.75 over Dec 3-5; SGA+Trae 36.7%.
+- Edgelord/Neck: 50.75 nail-biter; Edgelord never behind, 179.0 up after Dec 2, Neck took Dec 3 by 120.0; 6-3 AP Neck lost; Edgelord 16 scorers; Daniss Jenkins on both sheets (16.75 / 48.25).
+- Awards: Jokic POW (14.75 over AD); Blowout Cucky/Clowns; Hard Luck Neck; Schedule Gods ****; Biggest Day Cucky 297.5 (Dec 2); Floor Metti.
+- Live section: renderer has none; week 8 scores all 0.0 at run time, not published.
