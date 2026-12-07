@@ -63,6 +63,56 @@ def main():
     live = [g for g in base["schedule"] if g["matchupPeriodId"] == cur]
     out["live"] = [[names[g["home"]["teamId"]], g["home"].get("totalPoints", 0), g["away"].get("totalPoints", 0), names[g["away"]["teamId"]]] for g in live]
     out["liveScoringPeriod"] = base["scoringPeriodId"]
+
+    # standings also ordered by record then points for (use this for power rankings)
+    def _wl(r):
+        w, l = map(int, r["rec"].split("-"))
+        return (-(w / max(w + l, 1)), -r["pf"])
+    out["standingsByRecord"] = sorted(out["standings"], key=_wl)
+
+    # ---- waiver/FA moves and trades during the week, plus a CURRENT injury snapshot ----
+    import datetime
+    def _names(ids):
+        ids = sorted(set(ids)); res = {}
+        for i in range(0, len(ids), 40):
+            flt = json.dumps({"players": {"filterIds": {"value": ids[i:i+40]}, "filterStatuses": {"value": ["FREEAGENT", "WAIVERS", "ONTEAM"]}, "limit": 60, "sortPercOwned": {"sortPriority": 1, "sortAsc": False}}})
+            j = json.loads(subprocess.check_output(["curl", "-s", "-H", "X-Fantasy-Filter: " + flt, BASE + "?view=kona_player_info&scoringPeriodId=" + str(days[-1])]))
+            for pl in j.get("players", []):
+                res[pl["player"]["id"]] = pl["player"]["fullName"]
+        return res
+    tx = {}
+    for sp in days:
+        for x in get(["mTransactions2"], sp).get("transactions", []):
+            if x["type"] not in ("ROSTER", "FUTURE_ROSTER"):
+                tx[x["id"]] = x
+    wk_ids = [i["playerId"] for x in tx.values() for i in x.get("items", [])]
+    nm = _names(wk_ids)
+    moves, trades = [], []
+    for x in sorted(tx.values(), key=lambda x: x["proposedDate"]):
+        when = datetime.datetime.fromtimestamp(x["proposedDate"] / 1000, datetime.timezone.utc).strftime("%b %d %H:%M UTC")
+        team = names.get(x.get("teamId"), "?")
+        items = [(i["type"], nm.get(i["playerId"], str(i["playerId"])), names.get(i["fromTeamId"]), names.get(i["toTeamId"])) for i in x.get("items", [])]
+        if x["type"].startswith("TRADE"):
+            trades.append({"when": when, "team": team, "type": x["type"], "items": items})
+        else:
+            moves.append({"when": when, "team": team, "type": x["type"], "adds": [i[1] for i in items if i[0] == "ADD"], "drops": [i[1] for i in items if i[0] == "DROP"]})
+    out["moves"] = moves
+    out["trades"] = trades  # TRADE_ACCEPT/DECLINE events; proposals themselves are often not exposed, so be careful describing details
+    # points scored this week by each player (to say if a moved/injured player mattered)
+    wkpts = {}
+    for m in out["matchups"]:
+        for s in (m["win"], m["lose"]):
+            for pn, v in s["all"]:
+                wkpts[(s["team"], pn)] = v
+    ros = get(["mRoster"], days[-1])
+    inj = []
+    for t in ros["teams"]:
+        for e in t["roster"]["entries"]:
+            pl = e["playerPoolEntry"]["player"]
+            if pl.get("injuryStatus") not in ("ACTIVE", "NORMAL", None):
+                inj.append({"team": names[t["id"]], "player": pl["fullName"], "status": pl["injuryStatus"],
+                            "lineupSlot": e["lineupSlotId"], "weekPts": wkpts.get((names[t["id"]], pl["fullName"]))})
+    out["injuriesNow"] = inj  # snapshot at run time (after the week), NOT status during the week; lineupSlot 12/13 = bench/IR
     json.dump(out, sys.stdout, indent=1)
 
 

@@ -891,5 +891,600 @@
    "Halibarn"
   ]
  ],
- "liveScoringPeriod": 49
+ "liveScoringPeriod": 49,
+ "standingsByRecord": [
+  {
+   "team": "Edgelord",
+   "rec": "7-0",
+   "pf": 9908.5
+  },
+  {
+   "team": "Halibarn",
+   "rec": "6-1",
+   "pf": 9477.5
+  },
+  {
+   "team": "DaddyDunco",
+   "rec": "4-3",
+   "pf": 9791.0
+  },
+  {
+   "team": "Fourth time Cucky",
+   "rec": "4-3",
+   "pf": 9280.5
+  },
+  {
+   "team": "****",
+   "rec": "4-3",
+   "pf": 8977.25
+  },
+  {
+   "team": "Neck like Charlie Kirk",
+   "rec": "3-4",
+   "pf": 9387.25
+  },
+  {
+   "team": "Shaqramento Wings",
+   "rec": "3-4",
+   "pf": 8717.25
+  },
+  {
+   "team": "Karl-Anthony's Clowns",
+   "rec": "3-4",
+   "pf": 8713.5
+  },
+  {
+   "team": "Vishal's Spirited Team",
+   "rec": "1-6",
+   "pf": 7150.75
+  },
+  {
+   "team": "Wild Metti",
+   "rec": "0-7",
+   "pf": 7294.75
+  }
+ ],
+ "moves": [
+  {
+   "when": "Nov 30 09:10 UTC",
+   "team": "Shaqramento Wings",
+   "type": "FREEAGENT",
+   "adds": [
+    "Derik Queen"
+   ],
+   "drops": [
+    "Jakob Poeltl"
+   ]
+  },
+  {
+   "when": "Nov 30 09:53 UTC",
+   "team": "Fourth time Cucky",
+   "type": "FREEAGENT",
+   "adds": [
+    "P.J. Washington"
+   ],
+   "drops": [
+    "Matas Buzelis"
+   ]
+  },
+  {
+   "when": "Nov 30 20:48 UTC",
+   "team": "Fourth time Cucky",
+   "type": "FREEAGENT",
+   "adds": [
+    "Jordan Poole"
+   ],
+   "drops": [
+    "Cam Spencer"
+   ]
+  },
+  {
+   "when": "Nov 30 23:30 UTC",
+   "team": "DaddyDunco",
+   "type": "FREEAGENT",
+   "adds": [
+    "Jusuf Nurkic"
+   ],
+   "drops": []
+  },
+  {
+   "when": "Nov 30 23:36 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "FREEAGENT",
+   "adds": [
+    "Payton Pritchard"
+   ],
+   "drops": [
+    "Christian Braun"
+   ]
+  },
+  {
+   "when": "Dec 01 02:58 UTC",
+   "team": "Fourth time Cucky",
+   "type": "FREEAGENT",
+   "adds": [
+    "Darryn Peterson"
+   ],
+   "drops": [
+    "Jordan Poole"
+   ]
+  },
+  {
+   "when": "Dec 01 15:35 UTC",
+   "team": "Karl-Anthony's Clowns",
+   "type": "FREEAGENT",
+   "adds": [
+    "Collin Murray-Boyles"
+   ],
+   "drops": [
+    "Saddiq Bey"
+   ]
+  },
+  {
+   "when": "Dec 01 19:35 UTC",
+   "team": "Shaqramento Wings",
+   "type": "FREEAGENT",
+   "adds": [
+    "Buddy Hield"
+   ],
+   "drops": [
+    "Derik Queen"
+   ]
+  },
+  {
+   "when": "Dec 02 02:23 UTC",
+   "team": "Edgelord",
+   "type": "FREEAGENT",
+   "adds": [
+    "Scoot Henderson"
+   ],
+   "drops": [
+    "Daniss Jenkins"
+   ]
+  },
+  {
+   "when": "Dec 02 03:53 UTC",
+   "team": "Halibarn",
+   "type": "FREEAGENT",
+   "adds": [
+    "Wendell Carter Jr."
+   ],
+   "drops": []
+  },
+  {
+   "when": "Dec 02 15:09 UTC",
+   "team": "DaddyDunco",
+   "type": "FREEAGENT",
+   "adds": [
+    "Matas Buzelis"
+   ],
+   "drops": [
+    "Jrue Holiday"
+   ]
+  },
+  {
+   "when": "Dec 02 19:21 UTC",
+   "team": "Shaqramento Wings",
+   "type": "FREEAGENT",
+   "adds": [
+    "Andrew Nembhard"
+   ],
+   "drops": [
+    "Buddy Hield"
+   ]
+  },
+  {
+   "when": "Dec 03 00:03 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "FREEAGENT",
+   "adds": [
+    "Ace Bailey"
+   ],
+   "drops": [
+    "De'Andre Hunter"
+   ]
+  },
+  {
+   "when": "Dec 03 00:34 UTC",
+   "team": "Halibarn",
+   "type": "FREEAGENT",
+   "adds": [
+    "Peyton Watson"
+   ],
+   "drops": [
+    "Wendell Carter Jr."
+   ]
+  },
+  {
+   "when": "Dec 03 00:58 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "FREEAGENT",
+   "adds": [
+    "Alex Sarr"
+   ],
+   "drops": [
+    "Payton Pritchard"
+   ]
+  },
+  {
+   "when": "Dec 03 01:50 UTC",
+   "team": "Edgelord",
+   "type": "FREEAGENT",
+   "adds": [
+    "Tre Jones"
+   ],
+   "drops": [
+    "Rui Hachimura"
+   ]
+  },
+  {
+   "when": "Dec 03 06:18 UTC",
+   "team": "****",
+   "type": "FREEAGENT",
+   "adds": [
+    "Toumani Camara"
+   ],
+   "drops": [
+    "Zach LaVine"
+   ]
+  },
+  {
+   "when": "Dec 03 18:43 UTC",
+   "team": "Karl-Anthony's Clowns",
+   "type": "FREEAGENT",
+   "adds": [
+    "Brice Sensabaugh"
+   ],
+   "drops": [
+    "Collin Murray-Boyles"
+   ]
+  },
+  {
+   "when": "Dec 03 23:31 UTC",
+   "team": "DaddyDunco",
+   "type": "FREEAGENT",
+   "adds": [
+    "Devin Vassell"
+   ],
+   "drops": [
+    "Jonathan Kuminga"
+   ]
+  },
+  {
+   "when": "Dec 04 00:44 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "FREEAGENT",
+   "adds": [
+    "Julian Champagnie"
+   ],
+   "drops": [
+    "Alex Sarr"
+   ]
+  },
+  {
+   "when": "Dec 04 03:27 UTC",
+   "team": "Vishal's Spirited Team",
+   "type": "FREEAGENT",
+   "adds": [
+    "Dominick Barlow"
+   ],
+   "drops": []
+  },
+  {
+   "when": "Dec 04 15:01 UTC",
+   "team": "DaddyDunco",
+   "type": "FREEAGENT",
+   "adds": [
+    "Payton Pritchard"
+   ],
+   "drops": [
+    "Jusuf Nurkic"
+   ]
+  },
+  {
+   "when": "Dec 04 17:36 UTC",
+   "team": "Karl-Anthony's Clowns",
+   "type": "FREEAGENT",
+   "adds": [
+    "Luguentz Dort"
+   ],
+   "drops": [
+    "Brice Sensabaugh"
+   ]
+  },
+  {
+   "when": "Dec 05 01:33 UTC",
+   "team": "Karl-Anthony's Clowns",
+   "type": "FREEAGENT",
+   "adds": [
+    "Paul Reed"
+   ],
+   "drops": [
+    "Luguentz Dort"
+   ]
+  },
+  {
+   "when": "Dec 05 02:52 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "FREEAGENT",
+   "adds": [
+    "Daniss Jenkins"
+   ],
+   "drops": [
+    "Julian Champagnie"
+   ]
+  },
+  {
+   "when": "Dec 05 04:09 UTC",
+   "team": "Edgelord",
+   "type": "FREEAGENT",
+   "adds": [
+    "Cam Spencer"
+   ],
+   "drops": [
+    "Tre Jones"
+   ]
+  },
+  {
+   "when": "Dec 05 09:28 UTC",
+   "team": "Edgelord",
+   "type": "FREEAGENT",
+   "adds": [
+    "Isaiah Joe"
+   ],
+   "drops": [
+    "Day'Ron Sharpe"
+   ]
+  },
+  {
+   "when": "Dec 06 00:36 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "FREEAGENT",
+   "adds": [
+    "Wendell Carter Jr."
+   ],
+   "drops": [
+    "Daniss Jenkins"
+   ]
+  },
+  {
+   "when": "Dec 06 00:42 UTC",
+   "team": "Edgelord",
+   "type": "FREEAGENT",
+   "adds": [
+    "Bones Hyland"
+   ],
+   "drops": [
+    "Cam Spencer"
+   ]
+  },
+  {
+   "when": "Dec 06 00:43 UTC",
+   "team": "Edgelord",
+   "type": "FREEAGENT",
+   "adds": [
+    "Derrick Jones Jr."
+   ],
+   "drops": [
+    "Isaiah Joe"
+   ]
+  },
+  {
+   "when": "Dec 06 00:55 UTC",
+   "team": "****",
+   "type": "FREEAGENT",
+   "adds": [
+    "Anthony Black"
+   ],
+   "drops": [
+    "Toumani Camara"
+   ]
+  },
+  {
+   "when": "Dec 06 23:46 UTC",
+   "team": "****",
+   "type": "FREEAGENT",
+   "adds": [
+    "Derik Queen"
+   ],
+   "drops": [
+    "Anthony Black"
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "when": "Dec 05 05:32 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "TRADE_DECLINE",
+   "items": []
+  },
+  {
+   "when": "Dec 05 05:35 UTC",
+   "team": "Wild Metti",
+   "type": "TRADE_DECLINE",
+   "items": []
+  },
+  {
+   "when": "Dec 05 05:39 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "TRADE_DECLINE",
+   "items": []
+  },
+  {
+   "when": "Dec 05 05:46 UTC",
+   "team": "Wild Metti",
+   "type": "TRADE_ACCEPT",
+   "items": [
+    [
+     "DROP",
+     "Tristan da Silva",
+     "Wild Metti",
+     null
+    ],
+    [
+     "DROP",
+     "Neemias Queta",
+     "Wild Metti",
+     null
+    ]
+   ]
+  }
+ ],
+ "injuriesNow": [
+  {
+   "team": "Edgelord",
+   "player": "Cameron Boozer",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "Edgelord",
+   "player": "Dejounte Murray",
+   "status": "OUT",
+   "lineupSlot": 11,
+   "weekPts": null
+  },
+  {
+   "team": "Edgelord",
+   "player": "Jaden McDaniels",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 2,
+   "weekPts": 88.25
+  },
+  {
+   "team": "Wild Metti",
+   "player": "Jaren Jackson Jr.",
+   "status": "OUT",
+   "lineupSlot": 4,
+   "weekPts": null
+  },
+  {
+   "team": "Wild Metti",
+   "player": "RJ Barrett",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": null
+  },
+  {
+   "team": "Wild Metti",
+   "player": "Jaylen Brown",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": null
+  },
+  {
+   "team": "Karl-Anthony's Clowns",
+   "player": "Paolo Banchero",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "Karl-Anthony's Clowns",
+   "player": "Paul Reed",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 12,
+   "weekPts": 12.0
+  },
+  {
+   "team": "Shaqramento Wings",
+   "player": "Damian Lillard",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": null
+  },
+  {
+   "team": "Shaqramento Wings",
+   "player": "Lauri Markkanen",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "Neck like Charlie Kirk",
+   "player": "Chet Holmgren",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "Neck like Charlie Kirk",
+   "player": "Anthony Edwards",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": null
+  },
+  {
+   "team": "Fourth time Cucky",
+   "player": "Kawhi Leonard",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "****",
+   "player": "LaMelo Ball",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": null
+  },
+  {
+   "team": "****",
+   "player": "Stephen Curry",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": null
+  },
+  {
+   "team": "****",
+   "player": "Kon Knueppel",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "Halibarn",
+   "player": "Giannis Antetokounmpo",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 12,
+   "weekPts": 122.0
+  },
+  {
+   "team": "Halibarn",
+   "player": "OG Anunoby",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 3,
+   "weekPts": 105.5
+  },
+  {
+   "team": "Halibarn",
+   "player": "Coby White",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 12,
+   "weekPts": 90.75
+  },
+  {
+   "team": "Vishal's Spirited Team",
+   "player": "Cade Cunningham",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": null
+  },
+  {
+   "team": "Vishal's Spirited Team",
+   "player": "Jalen Duren",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "Vishal's Spirited Team",
+   "player": "Evan Mobley",
+   "status": "OUT",
+   "lineupSlot": 4,
+   "weekPts": null
+  }
+ ]
 }

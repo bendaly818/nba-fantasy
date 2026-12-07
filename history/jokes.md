@@ -46,3 +46,4 @@
 - Edgelord/Neck: 50.75 nail-biter; Edgelord never behind, 179.0 up after Dec 2, Neck took Dec 3 by 120.0; 6-3 AP Neck lost; Edgelord 16 scorers; Daniss Jenkins on both sheets (16.75 / 48.25).
 - Awards: Jokic POW (14.75 over AD); Blowout Cucky/Clowns; Hard Luck Neck; Schedule Gods ****; Biggest Day Cucky 297.5 (Dec 2); Floor Metti.
 - Live section: renderer has none; week 8 scores all 0.0 at run time, not published.
+- Wire/injuries (requested, week 7): Metti trade (out da Silva + Queta, in Barrett + Brown, both OUT); Neck/Edgelord 6 moves each (304.25 vs 252.5); Cucky wire pickups Washington+Peterson 261.75; Clowns 4 pickups 79.75; Shaq churn / **** Camara-Black-Queen; 17 OUT league-wide, Vishal/****/Metti 3 each, Mobley and Jackson Jr. OUT in starting C slot; Halibarn Giannis/Anunoby/White day-to-day, "paperwork is open".
