@@ -1,0 +1,1559 @@
+{
+ "matchupPeriod": 8,
+ "currentMatchupPeriod": 9,
+ "scoringDays": [
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55
+ ],
+ "matchups": [
+  {
+   "win": {
+    "team": "Karl-Anthony's Clowns",
+    "pts": 862.5,
+    "byDay": {
+     "49": 120.75,
+     "50": 54.0,
+     "51": 0.0,
+     "52": 304.75,
+     "53": 0.0,
+     "54": 287.75,
+     "55": 95.25
+    },
+    "top": [
+     [
+      "Moussa Diabate",
+      154.25
+     ],
+     [
+      "Karl-Anthony Towns",
+      136.75
+     ]
+    ],
+    "all": [
+     [
+      "Moussa Diabate",
+      154.25
+     ],
+     [
+      "Karl-Anthony Towns",
+      136.75
+     ],
+     [
+      "Trey Murphy III",
+      106.5
+     ],
+     [
+      "Cedric Coward",
+      103.0
+     ],
+     [
+      "Jalen Brunson",
+      90.5
+     ],
+     [
+      "Joel Embiid",
+      89.5
+     ],
+     [
+      "Devin Booker",
+      73.75
+     ],
+     [
+      "Darius Garland",
+      44.5
+     ],
+     [
+      "De'Anthony Melton",
+      27.5
+     ],
+     [
+      "Tre Jones",
+      22.25
+     ],
+     [
+      "Dylan Harper",
+      14.0
+     ]
+    ]
+   },
+   "lose": {
+    "team": "Vishal's Spirited Team",
+    "pts": 598.0,
+    "byDay": {
+     "49": 0.0,
+     "50": 0.0,
+     "51": 0.0,
+     "52": 247.0,
+     "53": 0.0,
+     "54": 164.5,
+     "55": 186.5
+    },
+    "top": [
+     [
+      "Michael Porter Jr.",
+      106.0
+     ],
+     [
+      "Brandon Ingram",
+      88.0
+     ]
+    ],
+    "all": [
+     [
+      "Michael Porter Jr.",
+      106.0
+     ],
+     [
+      "Brandon Ingram",
+      88.0
+     ],
+     [
+      "Franz Wagner",
+      79.0
+     ],
+     [
+      "Tyler Herro",
+      78.0
+     ],
+     [
+      "Jalen Smith",
+      64.0
+     ],
+     [
+      "Evan Mobley",
+      61.5
+     ],
+     [
+      "Josh Hart",
+      47.25
+     ],
+     [
+      "Josh Giddey",
+      36.5
+     ],
+     [
+      "Precious Achiuwa",
+      21.75
+     ],
+     [
+      "Dominick Barlow",
+      16.0
+     ]
+    ]
+   },
+   "margin": 264.5
+  },
+  {
+   "win": {
+    "team": "Cuckuzzi",
+    "pts": 917.0,
+    "byDay": {
+     "49": 141.0,
+     "50": 106.0,
+     "51": 0.0,
+     "52": 271.75,
+     "53": 0.0,
+     "54": 283.0,
+     "55": 115.25
+    },
+    "top": [
+     [
+      "Zion Williamson",
+      166.5
+     ],
+     [
+      "Yaxel Lendeborg",
+      160.75
+     ]
+    ],
+    "all": [
+     [
+      "Zion Williamson",
+      166.5
+     ],
+     [
+      "Yaxel Lendeborg",
+      160.75
+     ],
+     [
+      "Deni Avdija",
+      114.5
+     ],
+     [
+      "Brandin Podziemski",
+      96.5
+     ],
+     [
+      "Kyshawn George",
+      91.25
+     ],
+     [
+      "Dyson Daniels",
+      67.75
+     ],
+     [
+      "De'Aaron Fox",
+      39.5
+     ],
+     [
+      "Julian Champagnie",
+      39.0
+     ],
+     [
+      "Jared McCain",
+      35.5
+     ],
+     [
+      "Jarrett Allen",
+      34.0
+     ],
+     [
+      "Darryn Peterson",
+      27.0
+     ],
+     [
+      "Danny Wolf",
+      22.5
+     ],
+     [
+      "Saddiq Bey",
+      22.25
+     ]
+    ]
+   },
+   "lose": {
+    "team": "DaddyDunco",
+    "pts": 839.75,
+    "byDay": {
+     "49": 104.25,
+     "50": 88.5,
+     "51": 0.0,
+     "52": 238.25,
+     "53": 0.0,
+     "54": 240.75,
+     "55": 168.0
+    },
+    "top": [
+     [
+      "Julius Randle",
+      155.25
+     ],
+     [
+      "Jamal Murray",
+      115.25
+     ]
+    ],
+    "all": [
+     [
+      "Julius Randle",
+      155.25
+     ],
+     [
+      "Jamal Murray",
+      115.25
+     ],
+     [
+      "Donovan Mitchell",
+      101.5
+     ],
+     [
+      "Nikola Jokic",
+      97.0
+     ],
+     [
+      "Brandon Miller",
+      87.75
+     ],
+     [
+      "Darius Acuff Jr.",
+      65.0
+     ],
+     [
+      "Matas Buzelis",
+      59.5
+     ],
+     [
+      "Devin Vassell",
+      47.75
+     ],
+     [
+      "Domantas Sabonis",
+      47.0
+     ],
+     [
+      "Payton Pritchard",
+      40.75
+     ],
+     [
+      "Norman Powell",
+      23.0
+     ]
+    ]
+   },
+   "margin": 77.25
+  },
+  {
+   "win": {
+    "team": "****",
+    "pts": 1172.5,
+    "byDay": {
+     "49": 221.0,
+     "50": 146.25,
+     "51": 0.0,
+     "52": 230.25,
+     "53": 0.0,
+     "54": 258.75,
+     "55": 316.25
+    },
+    "top": [
+     [
+      "Scottie Barnes",
+      238.5
+     ],
+     [
+      "Victor Wembanyama",
+      179.5
+     ]
+    ],
+    "all": [
+     [
+      "Scottie Barnes",
+      238.5
+     ],
+     [
+      "Victor Wembanyama",
+      179.5
+     ],
+     [
+      "Stephen Curry",
+      159.5
+     ],
+     [
+      "Onyeka Okongwu",
+      108.0
+     ],
+     [
+      "Amen Thompson",
+      93.25
+     ],
+     [
+      "Miles Bridges",
+      79.0
+     ],
+     [
+      "Ja Morant",
+      59.75
+     ],
+     [
+      "Kris Murray",
+      49.75
+     ],
+     [
+      "Daniss Jenkins",
+      42.75
+     ],
+     [
+      "Anthony Black",
+      41.5
+     ],
+     [
+      "Jeremiah Fears",
+      38.25
+     ],
+     [
+      "Devin Vassell",
+      34.0
+     ],
+     [
+      "Kel'el Ware",
+      29.5
+     ],
+     [
+      "Derik Queen",
+      19.25
+     ]
+    ]
+   },
+   "lose": {
+    "team": "Shaqramento Wings",
+    "pts": 983.0,
+    "byDay": {
+     "49": 140.0,
+     "50": 48.0,
+     "51": 0.0,
+     "52": 302.25,
+     "53": 0.0,
+     "54": 226.5,
+     "55": 266.25
+    },
+    "top": [
+     [
+      "Ivica Zubac",
+      170.0
+     ],
+     [
+      "Immanuel Quickley",
+      145.5
+     ]
+    ],
+    "all": [
+     [
+      "Ivica Zubac",
+      170.0
+     ],
+     [
+      "Immanuel Quickley",
+      145.5
+     ],
+     [
+      "Kevin Durant",
+      125.5
+     ],
+     [
+      "Trae Young",
+      112.25
+     ],
+     [
+      "Shai Gilgeous-Alexander",
+      105.75
+     ],
+     [
+      "Kingston Flemings",
+      86.5
+     ],
+     [
+      "Rudy Gobert",
+      51.75
+     ],
+     [
+      "Jonathan Kuminga",
+      50.75
+     ],
+     [
+      "Fred VanVleet",
+      32.5
+     ],
+     [
+      "Andrew Nembhard",
+      29.75
+     ],
+     [
+      "Paul George",
+      25.0
+     ],
+     [
+      "Klay Thompson",
+      20.25
+     ],
+     [
+      "Lauri Markkanen",
+      19.75
+     ],
+     [
+      "Jordan Walsh",
+      7.75
+     ]
+    ]
+   },
+   "margin": 189.5
+  },
+  {
+   "win": {
+    "team": "Neck like Charlie Kirk",
+    "pts": 899.5,
+    "byDay": {
+     "49": 84.5,
+     "50": 147.25,
+     "51": 0.0,
+     "52": 236.75,
+     "53": 0.0,
+     "54": 189.75,
+     "55": 241.25
+    },
+    "top": [
+     [
+      "Jayson Tatum",
+      144.25
+     ],
+     [
+      "Keyonte George",
+      102.5
+     ]
+    ],
+    "all": [
+     [
+      "Jayson Tatum",
+      144.25
+     ],
+     [
+      "Keyonte George",
+      102.5
+     ],
+     [
+      "Davion Mitchell",
+      96.5
+     ],
+     [
+      "James Harden",
+      90.25
+     ],
+     [
+      "Day'Ron Sharpe",
+      78.25
+     ],
+     [
+      "Donovan Clingan",
+      76.5
+     ],
+     [
+      "Jabari Smith Jr.",
+      66.0
+     ],
+     [
+      "Aday Mara",
+      60.75
+     ],
+     [
+      "Cam Spencer",
+      46.25
+     ],
+     [
+      "Ace Bailey",
+      44.5
+     ],
+     [
+      "Jalen Johnson",
+      41.0
+     ],
+     [
+      "Jeremiah Fears",
+      30.75
+     ],
+     [
+      "Collin Murray-Boyles",
+      22.0
+     ]
+    ]
+   },
+   "lose": {
+    "team": "Metti's Sunset",
+    "pts": 693.0,
+    "byDay": {
+     "49": 138.25,
+     "50": 43.0,
+     "51": 0.0,
+     "52": 293.0,
+     "53": 0.0,
+     "54": 125.0,
+     "55": 93.75
+    },
+    "top": [
+     [
+      "Pascal Siakam",
+      134.25
+     ],
+     [
+      "Naz Reid",
+      126.0
+     ]
+    ],
+    "all": [
+     [
+      "Pascal Siakam",
+      134.25
+     ],
+     [
+      "Naz Reid",
+      126.0
+     ],
+     [
+      "Nickeil Alexander-Walker",
+      91.5
+     ],
+     [
+      "Jalen Green",
+      80.75
+     ],
+     [
+      "Cooper Flagg",
+      71.75
+     ],
+     [
+      "Austin Reaves",
+      62.25
+     ],
+     [
+      "Mikal Bridges",
+      51.0
+     ],
+     [
+      "Isaiah Hartenstein",
+      44.25
+     ],
+     [
+      "RJ Barrett",
+      31.25
+     ]
+    ]
+   },
+   "margin": 206.5
+  },
+  {
+   "win": {
+    "team": "Edgelord",
+    "pts": 837.25,
+    "byDay": {
+     "49": 100.5,
+     "50": 48.5,
+     "51": 0.0,
+     "52": 266.0,
+     "53": 0.0,
+     "54": 234.75,
+     "55": 187.5
+    },
+    "top": [
+     [
+      "Bam Adebayo",
+      139.0
+     ],
+     [
+      "Alperen Sengun",
+      123.5
+     ]
+    ],
+    "all": [
+     [
+      "Bam Adebayo",
+      139.0
+     ],
+     [
+      "Alperen Sengun",
+      123.5
+     ],
+     [
+      "Jakob Poeltl",
+      105.75
+     ],
+     [
+      "Tyrese Maxey",
+      95.25
+     ],
+     [
+      "Stephon Castle",
+      91.5
+     ],
+     [
+      "Jaden McDaniels",
+      65.75
+     ],
+     [
+      "VJ Edgecombe",
+      64.0
+     ],
+     [
+      "Dejounte Murray",
+      52.5
+     ],
+     [
+      "Desmond Bane",
+      48.0
+     ],
+     [
+      "De'Andre Hunter",
+      24.5
+     ],
+     [
+      "Isaiah Joe",
+      17.5
+     ],
+     [
+      "Allen Graves",
+      10.0
+     ]
+    ]
+   },
+   "lose": {
+    "team": "Halibarn",
+    "pts": 835.75,
+    "byDay": {
+     "49": 102.0,
+     "50": 69.5,
+     "51": 0.0,
+     "52": 285.5,
+     "53": 0.0,
+     "54": 287.5,
+     "55": 91.25
+    },
+    "top": [
+     [
+      "Giannis Antetokounmpo",
+      122.5
+     ],
+     [
+      "Anthony Davis",
+      117.75
+     ]
+    ],
+    "all": [
+     [
+      "Giannis Antetokounmpo",
+      122.5
+     ],
+     [
+      "Anthony Davis",
+      117.75
+     ],
+     [
+      "Tyrese Haliburton",
+      95.25
+     ],
+     [
+      "Derrick White",
+      80.5
+     ],
+     [
+      "Ausar Thompson",
+      71.75
+     ],
+     [
+      "Coby White",
+      65.5
+     ],
+     [
+      "LeBron James",
+      64.75
+     ],
+     [
+      "Ayo Dosunmu",
+      52.5
+     ],
+     [
+      "Kyrie Irving",
+      46.75
+     ],
+     [
+      "Ajay Mitchell",
+      39.25
+     ],
+     [
+      "AJ Dybantsa",
+      32.25
+     ],
+     [
+      "Aaron Wiggins",
+      29.0
+     ],
+     [
+      "Buddy Hield",
+      18.0
+     ]
+    ]
+   },
+   "margin": 1.5
+  }
+ ],
+ "scores": {
+  "Karl-Anthony's Clowns": 862.5,
+  "Vishal's Spirited Team": 598.0,
+  "Cuckuzzi": 917.0,
+  "DaddyDunco": 839.75,
+  "****": 1172.5,
+  "Shaqramento Wings": 983.0,
+  "Neck like Charlie Kirk": 899.5,
+  "Metti's Sunset": 693.0,
+  "Edgelord": 837.25,
+  "Halibarn": 835.75
+ },
+ "allPlay": {
+  "Karl-Anthony's Clowns": "5-4",
+  "Vishal's Spirited Team": "0-9",
+  "Cuckuzzi": "7-2",
+  "DaddyDunco": "4-5",
+  "****": "9-0",
+  "Shaqramento Wings": "8-1",
+  "Neck like Charlie Kirk": "6-3",
+  "Metti's Sunset": "1-8",
+  "Edgelord": "3-6",
+  "Halibarn": "2-7"
+ },
+ "lowestDay": [
+  0.0,
+  "****",
+  "51"
+ ],
+ "biggestDay": [
+  316.25,
+  "****",
+  "55"
+ ],
+ "standings": [
+  {
+   "team": "Edgelord",
+   "rec": "8-0",
+   "pf": 10745.75
+  },
+  {
+   "team": "DaddyDunco",
+   "rec": "4-4",
+   "pf": 10630.75
+  },
+  {
+   "team": "Halibarn",
+   "rec": "6-2",
+   "pf": 10313.25
+  },
+  {
+   "team": "Neck like Charlie Kirk",
+   "rec": "4-4",
+   "pf": 10286.75
+  },
+  {
+   "team": "Cuckuzzi",
+   "rec": "5-3",
+   "pf": 10197.5
+  },
+  {
+   "team": "****",
+   "rec": "5-3",
+   "pf": 10149.75
+  },
+  {
+   "team": "Shaqramento Wings",
+   "rec": "3-5",
+   "pf": 9700.25
+  },
+  {
+   "team": "Karl-Anthony's Clowns",
+   "rec": "4-4",
+   "pf": 9575.0
+  },
+  {
+   "team": "Metti's Sunset",
+   "rec": "0-8",
+   "pf": 7987.75
+  },
+  {
+   "team": "Vishal's Spirited Team",
+   "rec": "1-7",
+   "pf": 7748.75
+  }
+ ],
+ "live": [
+  [
+   "DaddyDunco",
+   0.0,
+   0.0,
+   "Karl-Anthony's Clowns"
+  ],
+  [
+   "Vishal's Spirited Team",
+   0.0,
+   0.0,
+   "Shaqramento Wings"
+  ],
+  [
+   "Cuckuzzi",
+   0.0,
+   0.0,
+   "Neck like Charlie Kirk"
+  ],
+  [
+   "****",
+   0.0,
+   0.0,
+   "Edgelord"
+  ],
+  [
+   "Metti's Sunset",
+   0.0,
+   0.0,
+   "Halibarn"
+  ]
+ ],
+ "liveScoringPeriod": 56,
+ "standingsByRecord": [
+  {
+   "team": "Edgelord",
+   "rec": "8-0",
+   "pf": 10745.75
+  },
+  {
+   "team": "Halibarn",
+   "rec": "6-2",
+   "pf": 10313.25
+  },
+  {
+   "team": "Cuckuzzi",
+   "rec": "5-3",
+   "pf": 10197.5
+  },
+  {
+   "team": "****",
+   "rec": "5-3",
+   "pf": 10149.75
+  },
+  {
+   "team": "DaddyDunco",
+   "rec": "4-4",
+   "pf": 10630.75
+  },
+  {
+   "team": "Neck like Charlie Kirk",
+   "rec": "4-4",
+   "pf": 10286.75
+  },
+  {
+   "team": "Karl-Anthony's Clowns",
+   "rec": "4-4",
+   "pf": 9575.0
+  },
+  {
+   "team": "Shaqramento Wings",
+   "rec": "3-5",
+   "pf": 9700.25
+  },
+  {
+   "team": "Vishal's Spirited Team",
+   "rec": "1-7",
+   "pf": 7748.75
+  },
+  {
+   "team": "Metti's Sunset",
+   "rec": "0-8",
+   "pf": 7987.75
+  }
+ ],
+ "moves": [
+  {
+   "when": "Dec 07 08:14 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "WAIVER",
+   "adds": [
+    "Day'Ron Sharpe"
+   ],
+   "drops": []
+  },
+  {
+   "when": "Dec 07 08:33 UTC",
+   "team": "Edgelord",
+   "type": "FREEAGENT",
+   "adds": [
+    "Jakob Poeltl"
+   ],
+   "drops": [
+    "Derrick Jones Jr."
+   ]
+  },
+  {
+   "when": "Dec 07 08:34 UTC",
+   "team": "Edgelord",
+   "type": "FREEAGENT",
+   "adds": [
+    "Allen Graves"
+   ],
+   "drops": [
+    "Bones Hyland"
+   ]
+  },
+  {
+   "when": "Dec 07 09:00 UTC",
+   "team": "Cuckuzzi",
+   "type": "FREEAGENT",
+   "adds": [
+    "Saddiq Bey"
+   ],
+   "drops": [
+    "P.J. Washington"
+   ]
+  },
+  {
+   "when": "Dec 07 09:44 UTC",
+   "team": "Karl-Anthony's Clowns",
+   "type": "FREEAGENT",
+   "adds": [
+    "De'Anthony Melton"
+   ],
+   "drops": [
+    "Paul Reed"
+   ]
+  },
+  {
+   "when": "Dec 07 17:35 UTC",
+   "team": "Halibarn",
+   "type": "FREEAGENT",
+   "adds": [
+    "Buddy Hield"
+   ],
+   "drops": [
+    "Peyton Watson"
+   ]
+  },
+  {
+   "when": "Dec 07 19:14 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "FREEAGENT",
+   "adds": [
+    "Collin Murray-Boyles"
+   ],
+   "drops": [
+    "Wendell Carter Jr."
+   ]
+  },
+  {
+   "when": "Dec 08 00:12 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "FREEAGENT",
+   "adds": [
+    "Cam Spencer"
+   ],
+   "drops": [
+    "Collin Murray-Boyles"
+   ]
+  },
+  {
+   "when": "Dec 08 02:00 UTC",
+   "team": "Cuckuzzi",
+   "type": "FREEAGENT",
+   "adds": [
+    "Julian Champagnie"
+   ],
+   "drops": [
+    "Saddiq Bey"
+   ]
+  },
+  {
+   "when": "Dec 08 02:27 UTC",
+   "team": "Halibarn",
+   "type": "FREEAGENT",
+   "adds": [
+    "Aaron Wiggins"
+   ],
+   "drops": [
+    "Buddy Hield"
+   ]
+  },
+  {
+   "when": "Dec 08 04:43 UTC",
+   "team": "****",
+   "type": "FREEAGENT",
+   "adds": [
+    "Kris Murray"
+   ],
+   "drops": [
+    "Derik Queen"
+   ]
+  },
+  {
+   "when": "Dec 08 23:44 UTC",
+   "team": "Shaqramento Wings",
+   "type": "FREEAGENT",
+   "adds": [
+    "Kingston Flemings"
+   ],
+   "drops": [
+    "Klay Thompson"
+   ]
+  },
+  {
+   "when": "Dec 08 23:44 UTC",
+   "team": "Shaqramento Wings",
+   "type": "FREEAGENT",
+   "adds": [
+    "Jordan Walsh"
+   ],
+   "drops": [
+    "Andrew Nembhard"
+   ]
+  },
+  {
+   "when": "Dec 10 15:01 UTC",
+   "team": "DaddyDunco",
+   "type": "FREEAGENT",
+   "adds": [
+    "Norman Powell"
+   ],
+   "drops": [
+    "Devin Vassell"
+   ]
+  },
+  {
+   "when": "Dec 11 06:18 UTC",
+   "team": "Halibarn",
+   "type": "FREEAGENT",
+   "adds": [
+    "Ajay Mitchell"
+   ],
+   "drops": []
+  },
+  {
+   "when": "Dec 11 08:58 UTC",
+   "team": "Shaqramento Wings",
+   "type": "FREEAGENT",
+   "adds": [
+    "Jonathan Kuminga"
+   ],
+   "drops": [
+    "Jordan Walsh"
+   ]
+  },
+  {
+   "when": "Dec 11 19:15 UTC",
+   "team": "Edgelord",
+   "type": "FREEAGENT",
+   "adds": [
+    "Isaiah Joe"
+   ],
+   "drops": [
+    "Scoot Henderson"
+   ]
+  },
+  {
+   "when": "Dec 11 19:16 UTC",
+   "team": "Edgelord",
+   "type": "FREEAGENT",
+   "adds": [
+    "De'Andre Hunter"
+   ],
+   "drops": [
+    "Allen Graves"
+   ]
+  },
+  {
+   "when": "Dec 11 22:08 UTC",
+   "team": "****",
+   "type": "FREEAGENT",
+   "adds": [
+    "Anthony Black"
+   ],
+   "drops": [
+    "Jeremiah Fears"
+   ]
+  },
+  {
+   "when": "Dec 12 22:44 UTC",
+   "team": "****",
+   "type": "FREEAGENT",
+   "adds": [
+    "Daniss Jenkins"
+   ],
+   "drops": [
+    "Kris Murray"
+   ]
+  },
+  {
+   "when": "Dec 12 22:45 UTC",
+   "team": "****",
+   "type": "FREEAGENT",
+   "adds": [
+    "Devin Vassell"
+   ],
+   "drops": [
+    "Anthony Black"
+   ]
+  },
+  {
+   "when": "Dec 12 23:30 UTC",
+   "team": "DaddyDunco",
+   "type": "FREEAGENT",
+   "adds": [
+    "Christian Braun"
+   ],
+   "drops": []
+  },
+  {
+   "when": "Dec 13 00:18 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "FREEAGENT",
+   "adds": [
+    "Aday Mara"
+   ],
+   "drops": [
+    "Ace Bailey"
+   ]
+  },
+  {
+   "when": "Dec 13 05:44 UTC",
+   "team": "Cuckuzzi",
+   "type": "FREEAGENT",
+   "adds": [
+    "Danny Wolf"
+   ],
+   "drops": [
+    "Darryn Peterson"
+   ]
+  },
+  {
+   "when": "Dec 13 07:05 UTC",
+   "team": "Cuckuzzi",
+   "type": "FREEAGENT",
+   "adds": [
+    "Jared McCain"
+   ],
+   "drops": [
+    "De'Aaron Fox"
+   ]
+  },
+  {
+   "when": "Dec 13 07:13 UTC",
+   "team": "Karl-Anthony's Clowns",
+   "type": "FREEAGENT",
+   "adds": [
+    "Tre Jones"
+   ],
+   "drops": [
+    "De'Anthony Melton"
+   ]
+  },
+  {
+   "when": "Dec 13 08:15 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "WAIVER",
+   "adds": [
+    "Jeremiah Fears"
+   ],
+   "drops": [
+    "Cam Spencer"
+   ]
+  },
+  {
+   "when": "Dec 14 01:37 UTC",
+   "team": "****",
+   "type": "FREEAGENT",
+   "adds": [
+    "Toumani Camara"
+   ],
+   "drops": [
+    "Daniss Jenkins"
+   ]
+  },
+  {
+   "when": "Dec 14 03:13 UTC",
+   "team": "Halibarn",
+   "type": "FREEAGENT",
+   "adds": [
+    "Peyton Watson"
+   ],
+   "drops": [
+    "Ajay Mitchell"
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "when": "Dec 07 17:57 UTC",
+   "team": "Metti's Sunset",
+   "type": "TRADE_DECLINE",
+   "items": []
+  },
+  {
+   "when": "Dec 11 00:12 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "TRADE_PROPOSAL",
+   "items": [
+    [
+     "TRADE",
+     "James Harden",
+     "Neck like Charlie Kirk",
+     "Metti's Sunset"
+    ],
+    [
+     "TRADE",
+     "Jabari Smith Jr.",
+     "Neck like Charlie Kirk",
+     "Metti's Sunset"
+    ],
+    [
+     "TRADE",
+     "Austin Reaves",
+     "Metti's Sunset",
+     "Neck like Charlie Kirk"
+    ]
+   ]
+  },
+  {
+   "when": "Dec 11 00:12 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "TRADE_PROPOSAL",
+   "items": [
+    [
+     "TRADE",
+     "Jabari Smith Jr.",
+     "Neck like Charlie Kirk",
+     "Metti's Sunset"
+    ],
+    [
+     "TRADE",
+     "Chet Holmgren",
+     "Neck like Charlie Kirk",
+     "Metti's Sunset"
+    ],
+    [
+     "TRADE",
+     "Naz Reid",
+     "Metti's Sunset",
+     "Neck like Charlie Kirk"
+    ]
+   ]
+  },
+  {
+   "when": "Dec 11 00:12 UTC",
+   "team": "Neck like Charlie Kirk",
+   "type": "TRADE_PROPOSAL",
+   "items": [
+    [
+     "TRADE",
+     "Cam Spencer",
+     "Neck like Charlie Kirk",
+     "Metti's Sunset"
+    ],
+    [
+     "TRADE",
+     "Austin Reaves",
+     "Metti's Sunset",
+     "Neck like Charlie Kirk"
+    ],
+    [
+     "TRADE",
+     "Naz Reid",
+     "Metti's Sunset",
+     "Neck like Charlie Kirk"
+    ],
+    [
+     "TRADE",
+     "Chet Holmgren",
+     "Neck like Charlie Kirk",
+     "Metti's Sunset"
+    ],
+    [
+     "TRADE",
+     "Davion Mitchell",
+     "Neck like Charlie Kirk",
+     "Metti's Sunset"
+    ]
+   ]
+  },
+  {
+   "when": "Dec 12 06:33 UTC",
+   "team": "Karl-Anthony's Clowns",
+   "type": "TRADE_DECLINE",
+   "items": []
+  }
+ ],
+ "injuriesNow": [
+  {
+   "team": "Edgelord",
+   "player": "Alperen Sengun",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 4,
+   "weekPts": 123.5
+  },
+  {
+   "team": "Edgelord",
+   "player": "Cameron Boozer",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "Metti's Sunset",
+   "player": "Jaren Jackson Jr.",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": null
+  },
+  {
+   "team": "Metti's Sunset",
+   "player": "Isaiah Hartenstein",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 4,
+   "weekPts": 44.25
+  },
+  {
+   "team": "Metti's Sunset",
+   "player": "RJ Barrett",
+   "status": "OUT",
+   "lineupSlot": 2,
+   "weekPts": 31.25
+  },
+  {
+   "team": "Metti's Sunset",
+   "player": "Jaylen Brown",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": null
+  },
+  {
+   "team": "Karl-Anthony's Clowns",
+   "player": "Paolo Banchero",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "Karl-Anthony's Clowns",
+   "player": "Joel Embiid",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 12,
+   "weekPts": 89.5
+  },
+  {
+   "team": "Karl-Anthony's Clowns",
+   "player": "Trey Murphy III",
+   "status": "OUT",
+   "lineupSlot": 2,
+   "weekPts": 106.5
+  },
+  {
+   "team": "Karl-Anthony's Clowns",
+   "player": "Ty Jerome",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": null
+  },
+  {
+   "team": "Karl-Anthony's Clowns",
+   "player": "Dylan Harper",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 1,
+   "weekPts": 14.0
+  },
+  {
+   "team": "Karl-Anthony's Clowns",
+   "player": "Jalen Brunson",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 12,
+   "weekPts": 90.5
+  },
+  {
+   "team": "Shaqramento Wings",
+   "player": "Damian Lillard",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "Shaqramento Wings",
+   "player": "Fred VanVleet",
+   "status": "OUT",
+   "lineupSlot": 11,
+   "weekPts": 32.5
+  },
+  {
+   "team": "Neck like Charlie Kirk",
+   "player": "Jayson Tatum",
+   "status": "OUT",
+   "lineupSlot": 2,
+   "weekPts": 144.25
+  },
+  {
+   "team": "Neck like Charlie Kirk",
+   "player": "Chet Holmgren",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "Neck like Charlie Kirk",
+   "player": "Jalen Johnson",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": 41.0
+  },
+  {
+   "team": "Neck like Charlie Kirk",
+   "player": "Anthony Edwards",
+   "status": "OUT",
+   "lineupSlot": 1,
+   "weekPts": null
+  },
+  {
+   "team": "Cuckuzzi",
+   "player": "Luka Doncic",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": null
+  },
+  {
+   "team": "Cuckuzzi",
+   "player": "Kawhi Leonard",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "Cuckuzzi",
+   "player": "Kyshawn George",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 1,
+   "weekPts": 91.25
+  },
+  {
+   "team": "****",
+   "player": "LaMelo Ball",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": null
+  },
+  {
+   "team": "****",
+   "player": "Kon Knueppel",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "Halibarn",
+   "player": "Tyrese Haliburton",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 0,
+   "weekPts": 95.25
+  },
+  {
+   "team": "Halibarn",
+   "player": "Kyrie Irving",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 12,
+   "weekPts": 46.75
+  },
+  {
+   "team": "Vishal's Spirited Team",
+   "player": "Cade Cunningham",
+   "status": "OUT",
+   "lineupSlot": 0,
+   "weekPts": null
+  },
+  {
+   "team": "Vishal's Spirited Team",
+   "player": "Jalen Duren",
+   "status": "OUT",
+   "lineupSlot": 13,
+   "weekPts": null
+  },
+  {
+   "team": "Vishal's Spirited Team",
+   "player": "Franz Wagner",
+   "status": "OUT",
+   "lineupSlot": 12,
+   "weekPts": 79.0
+  },
+  {
+   "team": "Vishal's Spirited Team",
+   "player": "Dominick Barlow",
+   "status": "DAY_TO_DAY",
+   "lineupSlot": 12,
+   "weekPts": 16.0
+  },
+  {
+   "team": "DaddyDunco",
+   "player": "Payton Pritchard",
+   "status": "OUT",
+   "lineupSlot": 1,
+   "weekPts": 40.75
+  }
+ ]
+}
