@@ -68,3 +68,13 @@
 - Awards: Flagg POW (39.25 over Giannis, 55.5 over Wemby); Blowout Dunco/Clowns (nail-biter Metti/Halibarn); Hard Luck Cucky (6-3 AP); Schedule Gods Shaq (1-8 AP); Biggest Day Clowns 325.0 (1.0 over ****); Floor Vishal 833.0 (279.75 below Shaq).
 - Wire: Metti trade log (9 declines, 2 accepts, Reaves 207.75 Neck/64.0 Metti, Harden 158.75 Metti/57.0 Neck); 7 adds each Neck/Cucky/Edgelord; 21 OUT/4 DTD snapshot, Clowns 5 OUT.
 - Live section: renderer has none; week 10 scores all 0.0 at run time, not published.
+
+## Week 10 (Dec 21 - Dec 27)
+- Shaq/Clowns: Clowns 289.5 Dec 21 (led 163.0) then 24.75 Dec 22 (180.75 under Shaq), won 1 of 7 days, "announced himself at the door and fell asleep on the couch"; Towns 241.0 + Harper 186.5 = 37.1%, Booker 150.75 (102.75 down), Bailey 120.0 only good move; Shaq 1,281.25 5th-best, 5-4 AP, Klay 7.25, LaVine (taken last week for Flemings) cut for Camara, "hostage negotiation with himself", "gap year".
+- Neck/Dunco: Dunco biggest day 393.75 Dec 27 (158.5 over Neck) lost by 54.75; 0.0 Dec 22, 111.75 vs 297.75 Dec 26, Neck up 213.25 into last day; "all the foreplay in the league", Jokic 290.25 + Murray 232.5 = 41.4%, Pritchard for Nembhard; Neck 6 adds 368.25, "pub crawl", Hunter 4h, McCain->Spencer->Jones 44.5 downgrade, Mara 83.25 -> Oubre 63.25.
+- Edgelord/Vishal: 604.5 (410.5 bigger than next), Vishal won 0 days, best day 207.0 Dec 21, 44.75 Dec 25 vs 204.25; Edgelord Dec 27 357.5 = 102.25 over Vishal Dec 22-25 (255.25); Cunningham OUT active slot, no Vucevic, zero moves, "spreadsheet and a man in a bathrobe", Jenkins 100.25.
+- Cuckuzzi/Halibarn: 41.5 nail-biter; Halibarn led 41.75 after Dec 25, won last day by 17.0; Cuckuzzi 1,362.5 best, 9-0 AP, 4 junk adds 119.5; Halibarn 6 adds (Bey nothing after Powell cut), Murray cut Dec 22 and re-added Dec 28, "refreshing the waiver page", no Blocked By James excuse (Giannis, AD played).
+- ****/Metti: **** 1,265.75 6th-best, 4-5 AP, won by 194.0, led every day, top-two 25.4% (lowest), Camara 77.5 cut for Champagnie 29.25, Champagnie cut within 18h, "drunk text and its apology"; Metti Flagg 258.75 (89.0 down), three moves in six minutes Dec 26, "just discovered the add button".
+- Awards: Jokic POW (31.5 over Flagg); Blowout Edgelord/Vishal (nail-biter Cuckuzzi/Halibarn); Hard Luck Halibarn (7-2 AP); Schedule Gods **** (4-5 AP); Biggest Day Dunco 393.75; Floor Vishal 720.25 (351.5 under Metti, 0-9).
+- Wire: no trades logged at all; 34 adds league-wide, Neck/Halibarn 6 each, Vishal 0; 18 OUT / 10 DTD snapshot.
+- Dec 24 was 0.0 for all ten teams (Dunco also 0.0 Dec 22). Live section: renderer has none; week 11 scores all 0.0 at run time, not published.
